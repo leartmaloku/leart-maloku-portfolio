@@ -15,3 +15,6 @@
 # Local env files
 .env
 .env.local
+
+# Oh My Claude Code
+.omc/
