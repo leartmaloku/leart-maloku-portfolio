@@ -37,6 +37,7 @@
             <li><a class="sidebar-nav__link" href="#exploration">Early Exploration</a></li>
             <li><a class="sidebar-nav__link" href="#research">User Research</a></li>
             <li><a class="sidebar-nav__link" href="#decisions">Key Design Decisions</a></li>
+            <li><a class="sidebar-nav__link" href="#express-checkout">Express Checkout</a></li>
             <li><a class="sidebar-nav__link" href="#final-design">Final Design</a></li>
             <li><a class="sidebar-nav__link" href="#outcome">Outcome &amp; Reflection</a></li>
           </ul>
@@ -48,14 +49,10 @@
 
         <!-- ====== SECTION 1: OVERVIEW ====== -->
         <section class="cs-section" id="overview" aria-labelledby="overview-heading">
-          <span class="cs-section-label">AbeBooks</span>
+          <span class="cs-section-label">Overview</span>
           <h1 class="cs-h1" id="overview-heading">One Page Checkout</h1>
 
-          <div class="divider" aria-hidden="true">
-            <span class="divider__line"></span>
-            <span class="divider__diamond">◆</span>
-            <span class="divider__line"></span>
-          </div>
+          <p class="cs-overview">Modernizing AbeBooks' legacy 3-step checkout into a seamless single-page experience, improving mobile conversion, accessibility, and buyer trust.</p>
 
           <div class="meta-grid">
             <div class="meta-grid__item">
@@ -76,38 +73,80 @@
             </div>
           </div>
 
+          <button class="lightbox-trigger" aria-label="View full size hero image" data-lightbox="hero-lightbox">
+            <img src="images/one-page-checkout-hero.png" alt="One Page Checkout — desktop and mobile final design" class="cs-hero-img" />
+          </button>
+
+          <p class="cs-body">AbeBooks is an Amazon-owned marketplace connecting buyers with independent booksellers across 50+ countries, specializing in rare, used, and out-of-print books. Despite its scale, the checkout experience hadn't kept pace with modern e-commerce standards. Buyers had to navigate three separate page loads to complete a purchase, a fragmented flow that was driving abandonment, frustrating mobile users, and falling short of basic accessibility requirements.</p>
+
+          <p class="cs-body">As the Lead UX Designer, I owned the project from first sketch to production handoff. I started with lo-fidelity exploration, mapping the happy path and testing layout approaches before gaining leadership sign-off to move forward. From there, I ran usability studies to validate the design with real buyers before moving into high-fidelity. I collaborated closely with Amazon teams to work through edge cases, refine interaction patterns, and ensure the design met A11Y standards. The final design launched across 5 languages and delivered measurable results: a 40bps improvement in checkout rate, a 26bps lift in place order rate, and an estimated $3M in annual GMS impact.</p>
+        </section>
+
+        <!-- ====== SECTION 2: THE CHALLENGE ====== -->
+        <section class="cs-section" id="challenge" aria-labelledby="challenge-heading">
           <div class="divider" aria-hidden="true">
             <span class="divider__line"></span>
             <span class="divider__diamond">◆</span>
             <span class="divider__line"></span>
           </div>
-
-          <div class="img-placeholder img-placeholder--hero" role="img" aria-label="Final design hero image placeholder">
-            <span class="img-placeholder__label">Final Design Hero Image</span>
-          </div>
-
-          <p class="cs-body">AbeBooks is an Amazon-owned marketplace connecting buyers with independent booksellers across 50+ countries. At the time of this project, the checkout experience required buyers to navigate a 3-step flow across separate page loads — a legacy system that was slowing transactions and hurting conversion, especially on mobile.</p>
-        </section>
-
-        <!-- ====== SECTION 2: THE CHALLENGE ====== -->
-        <section class="cs-section" id="challenge" aria-labelledby="challenge-heading">
           <span class="cs-section-label">The Challenge</span>
-          <h2 class="cs-h2" id="challenge-heading">Legacy slowed buyers and hurt mobile conversion</h2>
+          <h2 class="cs-h2" id="challenge-heading">A fragmented, aging checkout was costing buyers and the business</h2>
 
-          <p class="cs-body">User research and analytics revealed significant friction in the checkout funnel. Buyers were abandoning orders mid-flow, struggling with outdated UI patterns, and encountering painful experiences on mobile devices. The data pointed clearly to three core design issues.</p>
+          <p class="cs-body">AbeBooks' checkout hadn't seen meaningful investment in over 15 years. What started as a manageable multi-step flow had accumulated years of compliance requirements, payment method complexity, and technical debt, leaving buyers with a slow, confusing experience that varied significantly depending on who they were and what they were buying. For new buyers, who made up 60 to 75% of AbeBooks' customer base, the first purchase experience was the most unforgiving.</p>
 
           <div class="issue-cards">
             <div class="issue-card">
-              <p class="issue-card__label">Design Issue 1</p>
-              <p class="issue-card__text">The checkout required 3 separate page loads, slowing down every transaction.</p>
+              <p class="issue-card__label">Fragmented Flow</p>
+              <p class="issue-card__text">Completing a purchase required navigating 3 separate page loads, with no address autofill, no validation, and no way to recover easily if something went wrong.</p>
             </div>
             <div class="issue-card">
-              <p class="issue-card__label">Design Issue 2</p>
-              <p class="issue-card__text">The UI was outdated, didn't match industry checkout standards, and failed critical A11Y requirements.</p>
+              <p class="issue-card__label">Outdated UI</p>
+              <p class="issue-card__text">The interface hadn't kept pace with modern e-commerce standards, failing critical accessibility requirements and lacking the visual clarity expected by today's buyers.</p>
             </div>
             <div class="issue-card">
-              <p class="issue-card__label">Design Issue 3</p>
-              <p class="issue-card__text">Mobile usability performed poorly due to long page scrolling and unclear CTAs.</p>
+              <p class="issue-card__label">Poor Mobile Experience</p>
+              <p class="issue-card__text">Long forms, unclear CTAs, and no mobile optimizations made checkout on a phone frustrating enough to drive abandonment.</p>
+            </div>
+          </div>
+
+          <h3 class="cs-h3">Old Checkout</h3>
+          <div class="carousel" aria-label="Old checkout carousel">
+            <div class="carousel__track-wrapper">
+              <div class="carousel__track">
+                <div class="carousel__slide">
+                  <button class="lightbox-trigger" aria-label="View full size: Shipping Address Page" data-lightbox="lightbox-old-shipping">
+                    <img src="images/old_shipping_address_page.png" alt="Old checkout — Shipping Address Page" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">Shipping Address Page</p>
+                </div>
+                <div class="carousel__slide">
+                  <button class="lightbox-trigger" aria-label="View full size: Payment Method Page" data-lightbox="lightbox-old-payment">
+                    <img src="images/old_payment_method_page.png" alt="Old checkout — Payment Method Page" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">Payment Method Page</p>
+                </div>
+                <div class="carousel__slide">
+                  <button class="lightbox-trigger" aria-label="View full size: Order Review Page" data-lightbox="lightbox-old-order">
+                    <img src="images/old_order_review_page.png" alt="Old checkout — Order Review Page" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">Order Review Page</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel__btn carousel__btn--prev" aria-label="Previous slide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <button class="carousel__btn carousel__btn--next" aria-label="Next slide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+            <div class="carousel__dots" role="tablist" aria-label="Carousel slides">
+              <button class="carousel__dot carousel__dot--active" role="tab" aria-label="Slide 1" aria-selected="true"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 2" aria-selected="false"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 3" aria-selected="false"></button>
             </div>
           </div>
 
@@ -119,7 +158,7 @@
                   <circle cx="12" cy="7" r="4"/>
                 </svg>
               </div>
-              <blockquote class="feedback-quote__text">"Placing an order is really difficult and messed up. I tried to change my form of payment and it took me over 30 minutes to finally be able to place it. Changing ANYTHING needs to be easier."</blockquote>
+              <blockquote class="feedback-quote__text">"Your placement of ordering is really difficult and messed up. I tried to change my form of payment and it took me over 30 minutes to finally be able to place it. Changing ANYTHING needs to be easier."</blockquote>
             </div>
             <div class="feedback-quote">
               <div class="feedback-quote__avatar" aria-hidden="true">
@@ -128,7 +167,7 @@
                   <circle cx="12" cy="7" r="4"/>
                 </svg>
               </div>
-              <blockquote class="feedback-quote__text">"The check out procedure is a nightmare! Create a better checkout experience."</blockquote>
+              <blockquote class="feedback-quote__text">"Check out procedure is a nightmare! Create a better checkout experience."</blockquote>
             </div>
             <div class="feedback-quote">
               <div class="feedback-quote__avatar" aria-hidden="true">
@@ -137,42 +176,59 @@
                   <circle cx="12" cy="7" r="4"/>
                 </svg>
               </div>
-              <blockquote class="feedback-quote__text">"Eliminate all these unnecessary steps when it comes to completing my purchase. Get on par with Amazon in terms of ease of purchase."</blockquote>
+              <blockquote class="feedback-quote__text">"Eliminate all the steps to purchasing. Get on par with Amazon in ease of purchase."</blockquote>
             </div>
           </div>
         </section>
 
         <!-- ====== SECTION 3: EARLY EXPLORATION ====== -->
         <section class="cs-section" id="exploration" aria-labelledby="exploration-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
           <span class="cs-section-label">Early Exploration</span>
           <h2 class="cs-h2" id="exploration-heading">From Stripe mimicry to a custom one-page design</h2>
 
-          <p class="cs-body">During the project kickoff, the engineering team proposed reusing Stripe's checkout UI since we were already integrating with their back-end. I began lo-fidelity exploration mimicking Stripe's design patterns, deliberately keeping the design malleable enough to adapt if constraints changed.</p>
+          <p class="cs-body">When the project kicked off, the engineering team was already investigating whether we could reuse Stripe's Checkout UI for the Shipping and Payment sections. I started lo-fi exploration using Stripe's UI as a reference, while also staging how those components would sit alongside the rest of the information on the page. Even at this early stage, I was making calls on how everything fit together.</p>
 
-          <p class="cs-body">That instinct proved right — integrating Stripe's front-end proved impossible during this stage. Since one of our project tenets was building a checkout that didn't differ from industry standards, I transitioned to a custom design inspired by Stripe's clarity and hierarchy.</p>
+          <p class="cs-body">When it became clear that a full Stripe UI integration wasn't feasible, we pivoted to building the design from scratch. Since the lo-fi foundation was already in place, I completed the happy path design covering two core flows: the First Time Buyer and the Returning Customer.</p>
 
-          <h3 class="cs-h3">Lo-Fi Wireframes</h3>
+          <h3 class="cs-h3">Lo-Fidelity Wireframes</h3>
 
           <div class="carousel" aria-label="Lo-fi wireframe carousel">
             <div class="carousel__track-wrapper">
               <div class="carousel__track">
                 <div class="carousel__slide">
-                  <div class="img-placeholder" role="img" aria-label="Shipping Address Page wireframe placeholder">
-                    <span class="img-placeholder__label">Shipping Address Page</span>
-                  </div>
-                  <p class="carousel__slide-label">Shipping Address Page</p>
+                  <button class="lightbox-trigger" aria-label="View full size: First Time Buyer - Shipping address" data-lightbox="lightbox-lofi-1">
+                    <img src="images/lo_fi_first_time_buyer_shipping_address.png" alt="Lo-fi wireframe — First Time Buyer, Shipping address" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">First Time Buyer — Shipping Address</p>
                 </div>
                 <div class="carousel__slide">
-                  <div class="img-placeholder" role="img" aria-label="Payment Method Page wireframe placeholder">
-                    <span class="img-placeholder__label">Payment Method Page</span>
-                  </div>
-                  <p class="carousel__slide-label">Payment Method Page</p>
+                  <button class="lightbox-trigger" aria-label="View full size: First Time Buyer - Payment method" data-lightbox="lightbox-lofi-2">
+                    <img src="images/lo_fi_first_time_buyer_payment_method.png" alt="Lo-fi wireframe — First Time Buyer, Payment method" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">First Time Buyer — Payment Method</p>
                 </div>
                 <div class="carousel__slide">
-                  <div class="img-placeholder" role="img" aria-label="Order Review Page wireframe placeholder">
-                    <span class="img-placeholder__label">Order Review Page</span>
-                  </div>
-                  <p class="carousel__slide-label">Order Review Page</p>
+                  <button class="lightbox-trigger" aria-label="View full size: First Time Buyer - Order review" data-lightbox="lightbox-lofi-3">
+                    <img src="images/lo_fi_first_time_buyer_order_review.png" alt="Lo-fi wireframe — First Time Buyer, Order review" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">First Time Buyer — Order Review</p>
+                </div>
+                <div class="carousel__slide">
+                  <button class="lightbox-trigger" aria-label="View full size: Returning Buyer - Change address" data-lightbox="lightbox-lofi-4">
+                    <img src="images/lo_fi_returning_buyer_change_address.png" alt="Lo-fi wireframe — Returning Buyer, Change address" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">Returning Buyer — Change Address</p>
+                </div>
+                <div class="carousel__slide">
+                  <button class="lightbox-trigger" aria-label="View full size: Returning Buyer - Change payment method" data-lightbox="lightbox-lofi-5">
+                    <img src="images/lo_fi_returning_buyer_change_payment_method.png" alt="Lo-fi wireframe — Returning Buyer, Change payment method" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">Returning Buyer — Change Payment Method</p>
                 </div>
               </div>
             </div>
@@ -190,22 +246,51 @@
               <button class="carousel__dot carousel__dot--active" role="tab" aria-label="Slide 1" aria-selected="true"></button>
               <button class="carousel__dot" role="tab" aria-label="Slide 2" aria-selected="false"></button>
               <button class="carousel__dot" role="tab" aria-label="Slide 3" aria-selected="false"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 4" aria-selected="false"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 5" aria-selected="false"></button>
             </div>
           </div>
+
+          <p class="cs-body">After iterating with the UX team, I presented the happy path design to AbeBooks' Senior Leadership Team. The feedback was broadly positive and I walked away with their buy-in to move forward. The next step was to get the design in front of real users.</p>
         </section>
 
         <!-- ====== SECTION 4: USER RESEARCH ====== -->
         <section class="cs-section" id="research" aria-labelledby="research-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
           <span class="cs-section-label">User Research</span>
-          <h2 class="cs-h2" id="research-heading">Validating usability with 20 live buyers</h2>
+          <h2 class="cs-h2" id="research-heading">The design held up with real users from day one</h2>
 
-          <p class="cs-body">Once the lo-fidelity happy path was approved by organizational leadership, I moved to validation with real users.</p>
+          <p class="cs-body">With leadership buy-in secured, I recruited participants for moderated usability studies across desktop and mobile. Each session walked a participant through the happy path, covering the First Time Buyer and Returning Customer flows. All participants successfully completed the checkout without major issues. Feedback was consistently positive, with most noting the flow felt intuitive and comparable to what they'd expect from a modern e-commerce experience. Minor notes on labeling and edge case behaviors were captured and fed directly into the high-fidelity design.</p>
 
-          <p class="cs-body">I conducted 20 moderated usability studies — 10 participants observed on desktop, 10 on mobile.</p>
-
-          <p class="cs-body">All 20 participants successfully completed the checkout flow. Feedback was overwhelmingly positive with only minor notes on wording and visual hierarchy. No major usability issues were identified.</p>
-
-          <p class="cs-body">This gave me confidence to move quickly into high-fidelity design.</p>
+          <div class="research-table">
+            <div class="research-table__row">
+              <p class="research-table__label">Study type</p>
+              <p class="research-table__value">Moderated usability testing</p>
+            </div>
+            <div class="research-table__row">
+              <p class="research-table__label">Participants</p>
+              <p class="research-table__value">16 total, 8 desktop and 8 mobile</p>
+            </div>
+            <div class="research-table__row">
+              <p class="research-table__label">Recruitment</p>
+              <p class="research-table__value">UserTesting</p>
+            </div>
+            <div class="research-table__row">
+              <p class="research-table__label">Tasks</p>
+              <div class="research-table__value">
+                <ul class="research-table__list">
+                  <li>Add a shipping address (new buyer)</li>
+                  <li>Add a payment method (new buyer)</li>
+                  <li>Add, edit, and delete a shipping address (returning buyer)</li>
+                  <li>Add, edit, and delete a payment method (returning buyer)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
 
           <div class="feedback-block" aria-label="User research feedback">
             <div class="feedback-quote">
@@ -215,7 +300,8 @@
                   <circle cx="12" cy="7" r="4"/>
                 </svg>
               </div>
-              <blockquote class="feedback-quote__text">"Placing an order is really difficult and messed up. I tried to change my form of payment and it took me over 30 minutes to finally be able to place it. Changing ANYTHING needs to be easier."</blockquote>
+              <blockquote class="feedback-quote__text">"It was easy, straightforward and logical."</blockquote>
+              <cite class="feedback-quote__cite">Jim, Desktop participant</cite>
             </div>
             <div class="feedback-quote">
               <div class="feedback-quote__avatar" aria-hidden="true">
@@ -224,7 +310,8 @@
                   <circle cx="12" cy="7" r="4"/>
                 </svg>
               </div>
-              <blockquote class="feedback-quote__text">"The check out procedure is a nightmare! Create a better checkout experience."</blockquote>
+              <blockquote class="feedback-quote__text">"Overall experience: very intuitive, easy to get through."</blockquote>
+              <cite class="feedback-quote__cite">Dave, Desktop participant</cite>
             </div>
             <div class="feedback-quote">
               <div class="feedback-quote__avatar" aria-hidden="true">
@@ -233,41 +320,31 @@
                   <circle cx="12" cy="7" r="4"/>
                 </svg>
               </div>
-              <blockquote class="feedback-quote__text">"Eliminate all these unnecessary steps when it comes to completing my purchase. Get on par with Amazon in terms of ease of purchase."</blockquote>
-            </div>
-            <div class="feedback-quote">
-              <div class="feedback-quote__avatar" aria-hidden="true">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
-                  <circle cx="12" cy="7" r="4"/>
-                </svg>
-              </div>
-              <blockquote class="feedback-quote__text">"Please make your instructions and requirements clearer and foolproof. Ex: the name of a city had to be entered for the address. What if I don't live near a city? What do I enter?"</blockquote>
-            </div>
-            <div class="feedback-quote">
-              <div class="feedback-quote__avatar" aria-hidden="true">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
-                  <circle cx="12" cy="7" r="4"/>
-                </svg>
-              </div>
-              <blockquote class="feedback-quote__text">"I had great difficulty changing my shipping and billing addresses. The site was difficult to manage."</blockquote>
+              <blockquote class="feedback-quote__text">"Fairly well thought of checkout experience."</blockquote>
+              <cite class="feedback-quote__cite">Michael, Desktop participant</cite>
             </div>
           </div>
+
+          <p class="cs-body">With consistently positive results across all participants, I had the confidence to move forward. I compiled the findings into a research report and shared it with the broader organization. The path was clear: move into high-fidelity design using our Design System, and begin tackling the more complex patterns and edge cases.</p>
         </section>
 
         <!-- ====== SECTION 5: KEY DESIGN DECISIONS ====== -->
         <section class="cs-section" id="decisions" aria-labelledby="decisions-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
           <span class="cs-section-label">Key Design Decisions</span>
-          <h2 class="cs-h2" id="decisions-heading">Three moments that shaped the final design</h2>
+          <h2 class="cs-h2" id="decisions-heading">The decisions that shaped the final design</h2>
 
-          <p class="cs-body">After completing the high-fidelity design, I dove into edge cases and conducted review sessions with the Amazon A11Y and Amazon Checkout teams — specialists who have shaped Amazon's own checkout experience. Three decisions emerged from that process.</p>
+          <p class="cs-body">With the high-fidelity design complete and edge cases mapped out, I presented the work to Amazon's A11Y and Checkout teams for review. These were specialists who had shaped Amazon's own checkout experience, and their feedback was direct and detailed. Three decisions emerged from that process.</p>
 
           <div class="accordion">
 
             <div class="accordion__item accordion__item--open">
               <button class="accordion__trigger" aria-expanded="true" aria-controls="decision-1-body">
-                <span><span class="accordion__decision-num">Decision 1:</span> An accessible disabled 'Place Your Order' button</span>
+                <span><span class="accordion__decision-num">DECISION 1:</span> An accessible disabled 'Place Your Order' button</span>
                 <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="12" y1="5" x2="12" y2="19"/>
                   <line x1="5" y1="12" x2="19" y2="12"/>
@@ -275,17 +352,17 @@
               </button>
               <div class="accordion__body" id="decision-1-body" role="region">
                 <div class="accordion__body-inner">
-                  <p class="cs-body" style="margin-top: 0;">Rather than hiding the CTA entirely when customers hadn't completed all required fields, I designed a disabled button with contextual messaging beneath it — prompting users with "Add a shipping address" or "Select a payment method" depending on what was missing. This kept customers oriented without hiding their primary action. This solution was showcased to an Amazon accessibility design bar raiser and praised as an elegant accessibility solution.</p>
-                  <div class="img-placeholder" role="img" aria-label="Accessible disabled button design placeholder">
-                    <span class="img-placeholder__label">Design Image</span>
-                  </div>
+                  <p class="cs-body" style="margin-top: 0;">Three options were on the table: remove the button entirely, disable it, or dynamically mirror the secondary CTA copy in the main button. We dismissed the first quickly since we always wanted the primary CTA visible. The third felt clever but not quite right for our context. I made the case for disabling the button, paired with a contextual inline message explaining what was blocking the customer, for example: 'Add a payment method to place your order.' I also proposed making the disabled button clickable, triggering validation on incomplete sections rather than doing nothing. The Amazon A11Y team reviewed the approach and recognized it as an elegant accessibility solution.</p>
+                  <button class="lightbox-trigger" aria-label="View full size: Decision 1 design" data-lightbox="lightbox-decision-1">
+                    <img src="images/decision_1_accessible_place_your_order_button.png" alt="Decision 1 — Accessible disabled Place Your Order button design" class="cs-accordion-img" />
+                  </button>
                 </div>
               </div>
             </div>
 
             <div class="accordion__item">
               <button class="accordion__trigger" aria-expanded="false" aria-controls="decision-2-body">
-                <span><span class="accordion__decision-num">Decision 2:</span> Section numbering for clarity</span>
+                <span><span class="accordion__decision-num">DECISION 2:</span> Section numbering for clarity</span>
                 <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="12" y1="5" x2="12" y2="19"/>
                   <line x1="5" y1="12" x2="19" y2="12"/>
@@ -293,17 +370,23 @@
               </button>
               <div class="accordion__body" id="decision-2-body" role="region" aria-hidden="true">
                 <div class="accordion__body-inner">
-                  <p class="cs-body" style="margin-top: 0;">Even though we were moving to a single page, I preserved the sense of sequential steps by introducing numbered sub-headings: 1. Shipping Information, 2. Payment Method, 3. Review Order. This reduced cognitive load and helped customers orient themselves within a longer single-page form.</p>
-                  <div class="img-placeholder" role="img" aria-label="Section numbering design placeholder">
-                    <span class="img-placeholder__label">Design Image</span>
-                  </div>
+                  <p class="cs-body" style="margin-top: 0;">My original lo-fidelity and high-fidelity designs didn't include numbered section headings. Since we were moving to a single page, I reasoned that the step-by-step numbering from the old checkout wasn't necessary anymore. When we tested the prototype internally, that assumption was challenged. Without the numbers, the flow felt ambiguous, particularly for first-time buyers who had no prior frame of reference for how AbeBooks checkout worked. Given that new buyers made up 60 to 75% of our customer base, I reintroduced numbered headings:</p>
+                  <ol class="cs-numbered-list">
+                    <li>Shipping Information</li>
+                    <li>Payment Method</li>
+                    <li>Review Order</li>
+                  </ol>
+                  <p class="cs-body">A small detail that made a meaningful difference in orientation and trust.</p>
+                  <button class="lightbox-trigger" aria-label="View full size: Decision 2 design" data-lightbox="lightbox-decision-2">
+                    <img src="images/decision_2_section_numbering.png" alt="Decision 2 — Section numbering for clarity" class="cs-accordion-img" />
+                  </button>
                 </div>
               </div>
             </div>
 
             <div class="accordion__item">
               <button class="accordion__trigger" aria-expanded="false" aria-controls="decision-3-body">
-                <span><span class="accordion__decision-num">Decision 3:</span> Always-visible sections (no progressive disclosure)</span>
+                <span><span class="accordion__decision-num">DECISION 3:</span> Always-visible sections (no progressive disclosure)</span>
                 <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="12" y1="5" x2="12" y2="19"/>
                   <line x1="5" y1="12" x2="19" y2="12"/>
@@ -311,10 +394,10 @@
               </button>
               <div class="accordion__body" id="decision-3-body" role="region" aria-hidden="true">
                 <div class="accordion__body-inner">
-                  <p class="cs-body" style="margin-top: 0;">The Amazon Checkout team uses progressive disclosure — hiding later steps until earlier ones are complete. After reviewing this approach with their UX team, my team and I decided against it. Showing payment and order details upfront prioritized visibility and transparency, improving buyer trust.</p>
-                  <div class="img-placeholder" role="img" aria-label="Always-visible sections design placeholder">
-                    <span class="img-placeholder__label">Design Image</span>
-                  </div>
+                  <p class="cs-body" style="margin-top: 0;">The Amazon Checkout team made a strong case for progressive disclosure, arguing that customers should focus on one action at a time. We took it seriously, but ultimately decided against it. We wanted customers to immediately see the full range of payment options available, including wallets and all major credit cards, because that visibility builds confidence early in the flow. We also wanted the order summary always in view so customers knew exactly what they were buying. Transparency over focus was the right call for us.</p>
+                  <button class="lightbox-trigger" aria-label="View full size: Decision 3 design" data-lightbox="lightbox-decision-3">
+                    <img src="images/decision_3_no_progressive_disclosure.png" alt="Decision 3 — Always-visible sections, no progressive disclosure" class="cs-accordion-img" />
+                  </button>
                 </div>
               </div>
             </div>
@@ -322,31 +405,86 @@
           </div>
         </section>
 
-        <!-- ====== SECTION 6: FINAL DESIGN ====== -->
+        <!-- ====== SECTION 6: EXPRESS CHECKOUT ====== -->
+        <section class="cs-section" id="express-checkout" aria-labelledby="express-checkout-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
+          <span class="cs-section-label">Express Checkout</span>
+          <h2 class="cs-h2" id="express-checkout-heading">A fast follow that required convincing my own team</h2>
+
+          <p class="cs-body">While One Page Checkout was in A/B testing, I led a fast follow feature alongside one PM and two engineers: Express Checkout. The feature introduced a header section at the top of the checkout page, allowing customers to complete their purchase through Google Pay or Apple Pay without filling in any form fields. Our primary focus was the First Time Buyer segment, which represented 60 to 75% of our customer base, and increasing mobile conversion for customers using Apple Pay.</p>
+
+          <p class="cs-body">After about 8 to 10 weeks of A/B testing, One Page Checkout launched fully. Express Checkout entered A/B testing shortly after and launched within 6 weeks.</p>
+
+          <div class="accordion">
+
+            <div class="accordion__item accordion__item--open">
+              <button class="accordion__trigger" aria-expanded="true" aria-controls="decision-express-body">
+                <span>Hiding Express Checkout once a customer commits to standard checkout</span>
+                <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"/>
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+              </button>
+              <div class="accordion__body" id="decision-express-body" role="region">
+                <div class="accordion__body-inner">
+                  <p class="cs-body" style="margin-top: 0;">The PM and I felt strongly that always showing the Express Checkout header created a poor experience. If a customer began interacting with the standard checkout fields, adding or editing a shipping address or payment method, they were signaling they didn't want to use Express Checkout. Keeping it visible at that point wasted vertical space and introduced two competing CTAs once the Place Your Order button became enabled.</p>
+                  <p class="cs-body">When I presented this reasoning to my UX Manager, she disagreed. Her position was that hiding page elements feels jarring and inconsistent. Rather than concede the point, I built two prototypes. One followed her approach, keeping Express Checkout always visible regardless of what the customer did below. The other followed my approach, collapsing the Express Checkout section once the customer took any action in the standard checkout flow. After presenting both prototypes to the UX team, my approach was chosen. The side-by-side comparison made the case better than any verbal argument could have.</p>
+                  <button class="lightbox-trigger" aria-label="View full size: Express Checkout design" data-lightbox="lightbox-express">
+                    <img src="images/express_checkout.png" alt="Express Checkout — hiding once customer commits to standard checkout" class="cs-accordion-img" />
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ====== SECTION 7: FINAL DESIGN ====== -->
         <section class="cs-section" id="final-design" aria-labelledby="final-design-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
           <span class="cs-section-label">Final Design</span>
-          <h2 class="cs-h2" id="final-design-heading">The one-page checkout experience</h2>
+          <h2 class="cs-h2" id="final-design-heading">Designed for clarity, built for everyone</h2>
 
           <div class="carousel" aria-label="Final design carousel">
             <div class="carousel__track-wrapper">
               <div class="carousel__track">
                 <div class="carousel__slide">
-                  <div class="img-placeholder" role="img" aria-label="Final design — Shipping Address Page placeholder">
-                    <span class="img-placeholder__label">Shipping Address Page</span>
-                  </div>
-                  <p class="carousel__slide-label">Shipping Address Page</p>
+                  <button class="lightbox-trigger" aria-label="View full size: First Time Buyer - Shipping address" data-lightbox="lightbox-final-1">
+                    <img src="images/final_ftb_shipping_address.png" alt="Final design — First Time Buyer, Shipping address" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">First Time Buyer — Shipping Address</p>
                 </div>
                 <div class="carousel__slide">
-                  <div class="img-placeholder" role="img" aria-label="Final design — Payment Method Page placeholder">
-                    <span class="img-placeholder__label">Payment Method Page</span>
-                  </div>
-                  <p class="carousel__slide-label">Payment Method Page</p>
+                  <button class="lightbox-trigger" aria-label="View full size: First Time Buyer - Payment method" data-lightbox="lightbox-final-2">
+                    <img src="images/final_ftb_payment_method.png" alt="Final design — First Time Buyer, Payment method" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">First Time Buyer — Payment Method</p>
                 </div>
                 <div class="carousel__slide">
-                  <div class="img-placeholder" role="img" aria-label="Final design — Order Review Page placeholder">
-                    <span class="img-placeholder__label">Order Review Page</span>
-                  </div>
-                  <p class="carousel__slide-label">Order Review Page</p>
+                  <button class="lightbox-trigger" aria-label="View full size: First Time Buyer - Order review" data-lightbox="lightbox-final-3">
+                    <img src="images/final_ftb_order_review.png" alt="Final design — First Time Buyer, Order review" class="cs-carousel-img" style="object-position: left top;" />
+                  </button>
+                  <p class="carousel__slide-label">First Time Buyer — Order Review</p>
+                </div>
+                <div class="carousel__slide">
+                  <button class="lightbox-trigger" aria-label="View full size: Returning Buyer - Change address" data-lightbox="lightbox-final-4">
+                    <img src="images/final_rb_change_address.png" alt="Final design — Returning Buyer, Change address" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">Returning Buyer — Change Address</p>
+                </div>
+                <div class="carousel__slide">
+                  <button class="lightbox-trigger" aria-label="View full size: Returning Buyer - Change payment method" data-lightbox="lightbox-final-5">
+                    <img src="images/final_rb_change_payment_method.png" alt="Final design — Returning Buyer, Change payment method" class="cs-carousel-img" />
+                  </button>
+                  <p class="carousel__slide-label">Returning Buyer — Change Payment Method</p>
                 </div>
               </div>
             </div>
@@ -364,12 +502,19 @@
               <button class="carousel__dot carousel__dot--active" role="tab" aria-label="Slide 1" aria-selected="true"></button>
               <button class="carousel__dot" role="tab" aria-label="Slide 2" aria-selected="false"></button>
               <button class="carousel__dot" role="tab" aria-label="Slide 3" aria-selected="false"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 4" aria-selected="false"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 5" aria-selected="false"></button>
             </div>
           </div>
         </section>
 
-        <!-- ====== SECTION 7: OUTCOME & REFLECTION ====== -->
+        <!-- ====== SECTION 8: OUTCOME & REFLECTION ====== -->
         <section class="cs-section" id="outcome" aria-labelledby="outcome-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
           <span class="cs-section-label">Outcome &amp; Reflection</span>
           <h2 class="cs-h2" id="outcome-heading">Strong validation and a $3M impact</h2>
 
@@ -388,35 +533,157 @@
             </div>
           </div>
 
-          <h3 class="cs-h3">Highlights</h3>
-          <ul class="highlights-list">
-            <li class="highlights-list__item">
-              <span class="highlights-list__check" aria-hidden="true">✓</span>
-              <span>20/20 participants successfully completed the checkout flow in usability testing</span>
-            </li>
-            <li class="highlights-list__item">
-              <span class="highlights-list__check" aria-hidden="true">✓</span>
-              <span>Recognized by the AbeBooks UX team and Amazon A11Y Design team for accessibility innovation</span>
-            </li>
-            <li class="highlights-list__item">
-              <span class="highlights-list__check" aria-hidden="true">✓</span>
-              <span>Created a foundation for future AbeBooks and Amazon checkout patterns</span>
-            </li>
-          </ul>
+          <p class="cs-body">All 16 usability study participants successfully completed the checkout flow, giving us the confidence to move into production. The redesign launched across 5 languages and delivered measurable results: a 40bps improvement in checkout rate, a 26bps lift in place order rate, and an estimated $3M in annual GMS impact. The work was recognized by the AbeBooks UX team and the Amazon A11Y Design team for accessibility innovation, and established a foundation for future checkout patterns across AbeBooks and Amazon.</p>
 
-          <h3 class="cs-h3">Collaboration &amp; Challenges</h3>
-          <p class="cs-body">This project was highly collaborative across AbeBooks and Amazon. I worked with the PM and multiple engineers to map 10+ edge cases including direct seller payment methods, Multi-Factor Authentication, hard blocks on certain orders, and EU-specific messaging. I also partnered with Amazon A11Y, Amazon Checkout, and localization teams across 5 languages before launch.</p>
+          <p class="cs-body">This was one of the most cross-functional projects I have worked on. Bringing it to launch meant navigating input from the PM, the UX team, the technical team, Senior Leadership, and Amazon teams, each with valid but sometimes competing perspectives. The most important skill I developed was knowing when to listen, when to push back, and when to make the final call. Whether that meant building two prototypes to settle a design debate or reintroducing numbered headings after testing revealed an assumption was wrong, the through line was always the same: stay close to the user and let that guide the decision.</p>
 
-          <h3 class="cs-h3">Takeaways — Designing clarity at scale</h3>
-          <p class="cs-body">Leading this project taught me how to navigate conflicting opinions between teams. Whether input came from a seasoned designer or a junior developer, the practice was the same: be patient, weigh the alternatives, and think deeply about the user before making a key decision.</p>
-          <p class="cs-body">Systems-thinking, accessibility, and cross-functional collaboration were instrumental throughout. The biggest lesson: small visual details — a disabled button state, a numbered heading — can drive meaningful trust improvements at scale.</p>
-
-          <div class="callout">
-            "Balancing visibility, clarity, and accessibility yields trust and efficiency."
-          </div>
         </section>
 
       </article>
+    </div>
+
+    <div class="lightbox" id="lightbox-express" role="dialog" aria-modal="true" aria-label="Express Checkout design lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/express_checkout.png" alt="Express Checkout — hiding once customer commits to standard checkout" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-decision-1" role="dialog" aria-modal="true" aria-label="Decision 1 design lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/decision_1_accessible_place_your_order_button.png" alt="Decision 1 — Accessible disabled Place Your Order button design" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-decision-2" role="dialog" aria-modal="true" aria-label="Decision 2 design lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/decision_2_section_numbering.png" alt="Decision 2 — Section numbering for clarity" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-decision-3" role="dialog" aria-modal="true" aria-label="Decision 3 design lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/decision_3_no_progressive_disclosure.png" alt="Decision 3 — Always-visible sections, no progressive disclosure" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-lofi-1" role="dialog" aria-modal="true" aria-label="First Time Buyer — Shipping address lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/lo_fi_first_time_buyer_shipping_address.png" alt="Lo-fi wireframe — First Time Buyer, Shipping address" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-lofi-2" role="dialog" aria-modal="true" aria-label="First Time Buyer — Payment method lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/lo_fi_first_time_buyer_payment_method.png" alt="Lo-fi wireframe — First Time Buyer, Payment method" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-lofi-3" role="dialog" aria-modal="true" aria-label="First Time Buyer — Order review lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/lo_fi_first_time_buyer_order_review.png" alt="Lo-fi wireframe — First Time Buyer, Order review" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-lofi-4" role="dialog" aria-modal="true" aria-label="Returning Buyer — Change address lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/lo_fi_returning_buyer_change_address.png" alt="Lo-fi wireframe — Returning Buyer, Change address" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-lofi-5" role="dialog" aria-modal="true" aria-label="Returning Buyer — Change payment method lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/lo_fi_returning_buyer_change_payment_method.png" alt="Lo-fi wireframe — Returning Buyer, Change payment method" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-final-1" role="dialog" aria-modal="true" aria-label="Final design — First Time Buyer, Shipping address lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/final_ftb_shipping_address.png" alt="Final design — First Time Buyer, Shipping address" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-final-2" role="dialog" aria-modal="true" aria-label="Final design — First Time Buyer, Payment method lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/final_ftb_payment_method.png" alt="Final design — First Time Buyer, Payment method" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-final-3" role="dialog" aria-modal="true" aria-label="Final design — First Time Buyer, Order review lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/final_ftb_order_review.png" alt="Final design — First Time Buyer, Order review" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-final-4" role="dialog" aria-modal="true" aria-label="Final design — Returning Buyer, Change address lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/final_rb_change_address.png" alt="Final design — Returning Buyer, Change address" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-final-5" role="dialog" aria-modal="true" aria-label="Final design — Returning Buyer, Change payment method lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/final_rb_change_payment_method.png" alt="Final design — Returning Buyer, Change payment method" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-old-shipping" role="dialog" aria-modal="true" aria-label="Shipping Address Page lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/old_shipping_address_page.png" alt="Old checkout — Shipping Address Page" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-old-payment" role="dialog" aria-modal="true" aria-label="Payment Method Page lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/old_payment_method_page.png" alt="Old checkout — Payment Method Page" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-old-order" role="dialog" aria-modal="true" aria-label="Order Review Page lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/old_order_review_page.png" alt="Old checkout — Order Review Page" class="lightbox__img" />
+      </div>
+    </div>
+
+    <div class="lightbox" id="hero-lightbox" role="dialog" aria-modal="true" aria-label="Hero image lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">&#x2715;</button>
+      <div class="lightbox__backdrop"></div>
+      <div class="lightbox__content">
+        <img src="images/one-page-checkout-hero.png" alt="One Page Checkout — desktop and mobile final design" class="lightbox__img" />
+      </div>
     </div>
   </main>
 
@@ -537,6 +804,99 @@
     }
 
     document.querySelectorAll('.carousel').forEach(initCarousel);
+
+    /* ============================================================
+       Lightbox
+       ============================================================ */
+    (function () {
+      var activeLightbox = null;
+      var activeTriggers = [];
+      var activeIndex = 0;
+
+      // Inject nav buttons into every lightbox
+      document.querySelectorAll('.lightbox').forEach(function (lb) {
+        var nav = document.createElement('div');
+        nav.className = 'lightbox__nav';
+        nav.setAttribute('hidden', '');
+        nav.innerHTML =
+          '<button class="lightbox__nav-btn lightbox__nav-btn--prev" aria-label="Previous image"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>' +
+          '<button class="lightbox__nav-btn lightbox__nav-btn--next" aria-label="Next image"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>';
+        lb.appendChild(nav);
+      });
+
+      function navigateTo(index) {
+        if (!activeLightbox || activeTriggers.length <= 1) return;
+        activeIndex = ((index % activeTriggers.length) + activeTriggers.length) % activeTriggers.length;
+        var img = activeTriggers[activeIndex].querySelector('img');
+        var lbImg = activeLightbox.querySelector('.lightbox__img');
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+      }
+
+      function openLightbox(lightbox, triggers, index) {
+        activeLightbox = lightbox;
+        activeTriggers = triggers || [];
+        activeIndex = index || 0;
+        lightbox.removeAttribute('hidden');
+        var nav = lightbox.querySelector('.lightbox__nav');
+        if (activeTriggers.length > 1) {
+          nav.removeAttribute('hidden');
+        } else {
+          nav.setAttribute('hidden', '');
+        }
+        lightbox.querySelector('.lightbox__close').focus();
+      }
+
+      function closeLightbox() {
+        if (activeLightbox) {
+          activeLightbox.setAttribute('hidden', '');
+          activeLightbox = null;
+          activeTriggers = [];
+          activeIndex = 0;
+        }
+      }
+
+      document.querySelectorAll('.lightbox-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var id = trigger.getAttribute('data-lightbox');
+          var lightbox = document.getElementById(id);
+          if (!lightbox) return;
+          var carousel = trigger.closest('.carousel');
+          var triggers, index;
+          if (carousel) {
+            triggers = Array.from(carousel.querySelectorAll('.lightbox-trigger'));
+            index = triggers.indexOf(trigger);
+            var img = trigger.querySelector('img');
+            lightbox.querySelector('.lightbox__img').src = img.src;
+            lightbox.querySelector('.lightbox__img').alt = img.alt;
+          } else {
+            triggers = [trigger];
+            index = 0;
+          }
+          openLightbox(lightbox, triggers, index);
+        });
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!activeLightbox) return;
+        if (e.target.closest('.lightbox__nav-btn--prev')) navigateTo(activeIndex - 1);
+        else if (e.target.closest('.lightbox__nav-btn--next')) navigateTo(activeIndex + 1);
+      });
+
+      document.querySelectorAll('.lightbox__close').forEach(function (btn) {
+        btn.addEventListener('click', closeLightbox);
+      });
+
+      document.querySelectorAll('.lightbox__backdrop').forEach(function (backdrop) {
+        backdrop.addEventListener('click', closeLightbox);
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') navigateTo(activeIndex - 1);
+        if (e.key === 'ArrowRight') navigateTo(activeIndex + 1);
+      });
+    })();
   </script>
 
 </body>
