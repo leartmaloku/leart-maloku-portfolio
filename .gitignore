@@ -18,3 +18,7 @@
 
 # Oh My Claude Code
 .omc/
+
+# Assets (PDFs and images — tracked separately)
+work/**/*.pdf
+work/**/images/
