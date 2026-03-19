@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory Management — Leart Maloku</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <style>
+    .cs-img-placeholder {
+      background: #1a1a1a;
+      border: 1px dashed #2e2e2e;
+      border-radius: 6px;
+      min-height: 300px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #4a4a4a;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== NAV ====== -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="../../index.html" class="nav__logo" aria-label="Leart Maloku home">
+        LM<span class="nav__logo-dot">.</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary navigation">
+        <a href="../../index.html#work" class="nav__link">Work</a>
+        <a href="../../about.html" class="nav__link">About</a>
+        <a href="../../resume.pdf" class="nav__link" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="case-study-wrapper">
+
+      <!-- ====== SIDEBAR NAV ====== -->
+      <aside class="sidebar-nav" aria-label="Case study navigation">
+        <nav>
+          <ul class="sidebar-nav__list">
+            <li><a class="sidebar-nav__link sidebar-nav__link--active" href="#overview">Overview</a></li>
+            <li><a class="sidebar-nav__link" href="#challenge">The Challenge</a></li>
+            <li><a class="sidebar-nav__link" href="#exploration">Early Exploration</a></li>
+            <li><a class="sidebar-nav__link" href="#research">Research</a></li>
+            <li><a class="sidebar-nav__link" href="#decisions">Key Design Decisions</a></li>
+            <li><a class="sidebar-nav__link" href="#final-design">Final Design</a></li>
+            <li><a class="sidebar-nav__link" href="#outcome">Outcome &amp; Reflection</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- ====== CASE STUDY CONTENT ====== -->
+      <article class="case-study">
+
+        <!-- ====== SECTION 1: OVERVIEW ====== -->
+        <section class="cs-section" id="overview" aria-labelledby="overview-heading">
+          <span class="cs-section-label">Overview</span>
+          <h1 class="cs-h1" id="overview-heading">Inventory Management</h1>
+
+          <p class="cs-overview">Rebuilding AbeBooks' aging online inventory management system to modernize the seller experience, improve usability, and support migration from legacy tools.</p>
+
+          <div class="meta-grid">
+            <div class="meta-grid__item">
+              <p class="meta-grid__label">My Role</p>
+              <p class="meta-grid__value">UX Designer (De-facto Project Lead)</p>
+            </div>
+            <div class="meta-grid__item">
+              <p class="meta-grid__label">Timeline</p>
+              <p class="meta-grid__value">7 Months</p>
+            </div>
+            <div class="meta-grid__item">
+              <p class="meta-grid__label">Team</p>
+              <p class="meta-grid__value">3 Product Managers · 4 Software Engineers · UX Design Team · Business Analyst</p>
+            </div>
+            <div class="meta-grid__item">
+              <p class="meta-grid__label">Tools</p>
+              <p class="meta-grid__value">Figma · UserZoom · Jira</p>
+            </div>
+          </div>
+
+          <div class="cs-img-placeholder" role="img" aria-label="Final Design Hero Image">Final Design Hero Image</div>
+
+          <p class="cs-body">AbeBooks is an Amazon-owned marketplace connecting buyers with independent booksellers across 50+ countries. Sellers manage their inventory through a variety of tools. Some use HomeBase, a legacy desktop application. Others use third-party inventory management software and upload files directly to AbeBooks. And some manage their inventory entirely through AbeBooks' online system. It was this online system that was the focus of this project. It was old, limiting, and overdue for a rebuild. The goal was to improve it for existing users, create a compelling reason for HomeBase sellers to migrate online, and better support sellers who use third-party tools alongside our platform.</p>
+
+          <p class="cs-body">This project was originally scoped for a senior designer on our team. When they left, I took it on as a mid-level designer, functioning as the de-facto project lead during a period of significant PM instability. Over roughly 7 months, I ran design reviews with the engineering team, maintained project vision through three PM transitions, conducted two rounds of user research, and delivered a modernized inventory management experience that is still evolving today. It remains one of the projects I am most proud of.</p>
+        </section>
+
+        <!-- ====== SECTION 2: THE CHALLENGE ====== -->
+        <section class="cs-section" id="challenge" aria-labelledby="challenge-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
+          <span class="cs-section-label">The Challenge</span>
+          <h2 class="cs-h2" id="challenge-heading">An aging online system that was holding sellers back</h2>
+
+          <p class="cs-body">The online inventory management system on AbeBooks had not kept pace with modern standards. Sellers managing their inventory online were working with an outdated interface, unclear listing statuses, and tooling that made even basic tasks feel laborious. The data and feedback pointed clearly to three core problems.</p>
+
+          <div class="issue-cards">
+            <div class="issue-card">
+              <p class="issue-card__label">Fragmented Seller Ecosystem</p>
+              <p class="issue-card__text">Sellers used multiple tools to manage their inventory, HomeBase Desktop, third-party software, and the online system, with no unified path to bring them together online.</p>
+            </div>
+            <div class="issue-card">
+              <p class="issue-card__label">Limited Image Capabilities</p>
+              <p class="issue-card__text">The old system capped listings at 5 images and offered no editing tools. Sellers could not crop or rotate images, limiting the quality of their listings.</p>
+            </div>
+            <div class="issue-card">
+              <p class="issue-card__label">Poor Bulk Editing</p>
+              <p class="issue-card__text">Making changes across multiple listings required tedious one-by-one edits with no efficient way to update price, quantity, or shipping at scale.</p>
+            </div>
+          </div>
+
+          <span class="cs-section-label">Previous Design</span>
+          <div class="carousel" aria-label="Previous design carousel">
+            <div class="carousel__track-wrapper">
+              <div class="carousel__track">
+                <div class="carousel__slide">
+                  <div class="cs-img-placeholder" role="img" aria-label="Find Listing Page">Find Listing Page</div>
+                  <p class="carousel__slide-label">Find Listing Page</p>
+                </div>
+                <div class="carousel__slide">
+                  <div class="cs-img-placeholder" role="img" aria-label="Manage Listings Page">Manage Listings Page</div>
+                  <p class="carousel__slide-label">Manage Listings Page</p>
+                </div>
+                <div class="carousel__slide">
+                  <div class="cs-img-placeholder" role="img" aria-label="Create Listing Page">Create Listing Page</div>
+                  <p class="carousel__slide-label">Create Listing Page</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel__btn carousel__btn--prev" aria-label="Previous slide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <button class="carousel__btn carousel__btn--next" aria-label="Next slide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+            <div class="carousel__dots" role="tablist" aria-label="Carousel slides">
+              <button class="carousel__dot carousel__dot--active" role="tab" aria-label="Slide 1" aria-selected="true"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 2" aria-selected="false"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 3" aria-selected="false"></button>
+            </div>
+          </div>
+
+          <div class="feedback-block" aria-label="Seller feedback">
+            <div class="feedback-quote">
+              <div class="feedback-quote__avatar" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </div>
+              <blockquote class="feedback-quote__text">"[Placeholder: seller quote about old system]"</blockquote>
+            </div>
+            <div class="feedback-quote">
+              <div class="feedback-quote__avatar" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </div>
+              <blockquote class="feedback-quote__text">"[Placeholder: seller quote about old system]"</blockquote>
+            </div>
+            <div class="feedback-quote">
+              <div class="feedback-quote__avatar" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </div>
+              <blockquote class="feedback-quote__text">"[Placeholder: seller quote about old system]"</blockquote>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====== SECTION 3: EARLY EXPLORATION ====== -->
+        <section class="cs-section" id="exploration" aria-labelledby="exploration-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
+          <span class="cs-section-label">Early Exploration</span>
+          <h2 class="cs-h2" id="exploration-heading">Starting with mockups to define a better seller experience</h2>
+
+          <p class="cs-body">This project began with an existing concept rather than a discovery phase. I jumped directly into mockups, designing three core experiences: a Manage Listings table that was searchable and filterable at scale, a Create and Edit Listing form with a streamlined layout, and an initial bulk-edit workflow built into the Manage Listings page. From the start I worked closely with the engineering team to validate what was technically feasible before committing to any direction.</p>
+
+          <p class="cs-body">The bulk-edit workflow went through significant debate between myself, my manager, and the technical team. The original approach kept bulk editing within the Manage Listings page itself. After back and forth about the limitations of that pattern for sellers managing large inventories, I made the case for a dedicated Bulk Edit page, giving sellers the space and clarity needed to make changes at scale. The Manage Listings table also went through more iterations than any other part of the project, with countless design and technical reviews shaping its column structure, status display, filtering behavior, and performance approach.</p>
+
+          <h3 class="cs-h3">Initial Mockups</h3>
+
+          <div class="carousel" aria-label="Initial mockups carousel">
+            <div class="carousel__track-wrapper">
+              <div class="carousel__track">
+                <div class="carousel__slide">
+                  <div class="cs-img-placeholder" role="img" aria-label="Manage Listings">Manage Listings</div>
+                  <p class="carousel__slide-label">Manage Listings</p>
+                </div>
+                <div class="carousel__slide">
+                  <div class="cs-img-placeholder" role="img" aria-label="Create and Edit Listing">Create and Edit Listing</div>
+                  <p class="carousel__slide-label">Create and Edit Listing</p>
+                </div>
+                <div class="carousel__slide">
+                  <div class="cs-img-placeholder" role="img" aria-label="Bulk Edit">Bulk Edit</div>
+                  <p class="carousel__slide-label">Bulk Edit</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel__btn carousel__btn--prev" aria-label="Previous slide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <button class="carousel__btn carousel__btn--next" aria-label="Next slide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+            <div class="carousel__dots" role="tablist" aria-label="Carousel slides">
+              <button class="carousel__dot carousel__dot--active" role="tab" aria-label="Slide 1" aria-selected="true"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 2" aria-selected="false"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 3" aria-selected="false"></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====== SECTION 4: RESEARCH ====== -->
+        <section class="cs-section" id="research" aria-labelledby="research-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
+          <span class="cs-section-label">Research</span>
+          <h2 class="cs-h2" id="research-heading">Two rounds of testing, from prototype to live product</h2>
+
+          <p class="cs-body">Research happened in two distinct phases tied to our rollout strategy. We planned to launch the new system first to a small group of sellers in a closed beta before opening it more broadly. This gave us a natural opportunity to test twice: once before launch with a prototype, and once after with sellers actively using the real product.</p>
+
+          <p class="cs-body">Round 1 was a pre-release usability study with 7 sellers across the US, UK, Canada, and Germany, moderated via UserZoom and Amazon Chime. Sessions averaged 45 minutes to an hour. Sellers interacted with a static Figma prototype, testing features across Manage Listings and the Create and Edit Listing pages including filtering, sorting, editing, and bulk editing. The Create and Edit pages were not fully interactive at this stage. Sellers gave feedback on the overall look and feel and flagged missing features they expected to see.</p>
+
+          <p class="cs-body">Round 2 was a series of closed-beta interviews with 6 active sellers who had already begun using the live tool. Unlike the first round, this was a true representation of the product in use. We wanted to understand what was working, what friction remained, and what sellers were discovering for the first time. Between the two rounds, we had addressed several gaps from the initial study: quick image editing capabilities, improved search, and new filtering options in the Manage Listings grid, among other improvements.</p>
+
+          <span class="cs-section-label">Round 1</span>
+          <div class="research-table">
+            <div class="research-table__row">
+              <p class="research-table__label">Study type</p>
+              <p class="research-table__value">Pre-release usability study</p>
+            </div>
+            <div class="research-table__row">
+              <p class="research-table__label">Participants</p>
+              <p class="research-table__value">7 sellers across US, UK, Canada, and Germany</p>
+            </div>
+            <div class="research-table__row">
+              <p class="research-table__label">Method</p>
+              <p class="research-table__value">Moderated via UserZoom and Amazon Chime</p>
+            </div>
+            <div class="research-table__row">
+              <p class="research-table__label">Format</p>
+              <p class="research-table__value">Static Figma prototype</p>
+            </div>
+          </div>
+
+          <span class="cs-section-label">Round 2</span>
+          <div class="research-table">
+            <div class="research-table__row">
+              <p class="research-table__label">Study type</p>
+              <p class="research-table__value">Closed-beta interviews</p>
+            </div>
+            <div class="research-table__row">
+              <p class="research-table__label">Participants</p>
+              <p class="research-table__value">6 active beta sellers</p>
+            </div>
+            <div class="research-table__row">
+              <p class="research-table__label">Format</p>
+              <p class="research-table__value">Live product</p>
+            </div>
+          </div>
+
+          <span class="cs-section-label">Round 1 Feedback</span>
+          <div class="feedback-block" aria-label="Round 1 seller feedback">
+            <div class="feedback-quote">
+              <div class="feedback-quote__avatar" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </div>
+              <blockquote class="feedback-quote__text">"I don't know what suppressed means."</blockquote>
+            </div>
+            <div class="feedback-quote">
+              <div class="feedback-quote__avatar" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </div>
+              <blockquote class="feedback-quote__text">"Why is something suppressed?"</blockquote>
+            </div>
+            <div class="feedback-quote">
+              <div class="feedback-quote__avatar" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </div>
+              <blockquote class="feedback-quote__text">"I'm unsure about what offline could mean."</blockquote>
+            </div>
+          </div>
+
+          <span class="cs-section-label">Round 2 Feedback</span>
+          <div class="feedback-block" aria-label="Round 2 seller feedback">
+            <div class="feedback-quote">
+              <div class="feedback-quote__avatar" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </div>
+              <blockquote class="feedback-quote__text">"It's easier to use, it walks you through things. We're an all-volunteer operation that requires training and this is much easier to show someone what to do."</blockquote>
+            </div>
+            <div class="feedback-quote">
+              <div class="feedback-quote__avatar" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </div>
+              <blockquote class="feedback-quote__text">"The add images works great. Very quick and easy to manage. Much better than the old system which would take time loading."</blockquote>
+            </div>
+            <div class="feedback-quote">
+              <div class="feedback-quote__avatar" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </div>
+              <blockquote class="feedback-quote__text">"The listing editor is easy to manipulate and use. The big font makes it easy to read and it is easy to go top to bottom when filling out all the info."</blockquote>
+            </div>
+          </div>
+
+          <p class="cs-body">Findings from both rounds fed directly into design iterations. The closed-beta report described the new system as a significant improvement, with sellers highlighting image management, faster workflows, and layout clarity as standout strengths.</p>
+        </section>
+
+        <!-- ====== SECTION 5: KEY DESIGN DECISIONS ====== -->
+        <section class="cs-section" id="decisions" aria-labelledby="decisions-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
+          <span class="cs-section-label">Key Design Decisions</span>
+          <h2 class="cs-h2" id="decisions-heading">The decisions that shaped the final design</h2>
+
+          <p class="cs-body">Three decisions emerged across the design and engineering process that had the most meaningful impact on the final experience.</p>
+
+          <div class="accordion">
+
+            <div class="accordion__item accordion__item--open">
+              <button class="accordion__trigger" aria-expanded="true" aria-controls="decision-1-body">
+                <span><span class="accordion__decision-num">DECISION 1:</span> Bulk Edit page over an in-page workflow</span>
+                <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"/>
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+              </button>
+              <div class="accordion__body" id="decision-1-body" role="region">
+                <div class="accordion__body-inner">
+                  <p class="cs-body" style="margin-top: 0;">The original approach kept bulk editing within the Manage Listings page itself. After back and forth with my manager and the technical team, I made the case for a dedicated Bulk Edit page. A panel or inline approach would feel cramped for sellers managing hundreds or thousands of listings. A full dedicated page gave sellers the space to see their listings clearly, make inline edits across multiple fields simultaneously, and review changes before publishing. The pattern was inspired by eBay and Shopify and worked similarly to a spreadsheet, which was a workflow many sellers already understood.</p>
+                  <div class="cs-img-placeholder" role="img" aria-label="Bulk Edit Page">Bulk Edit Page</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__trigger" aria-expanded="false" aria-controls="decision-2-body">
+                <span><span class="accordion__decision-num">DECISION 2:</span> Single-column form layout</span>
+                <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"/>
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+              </button>
+              <div class="accordion__body" id="decision-2-body" role="region" aria-hidden="true">
+                <div class="accordion__body-inner">
+                  <p class="cs-body" style="margin-top: 0;">The legacy Create Listing form used a two-column layout that spread fields across the page in a way that was hard to follow and prone to input errors. I replaced it with a single-column layout with sticky left navigation that let sellers jump directly to any section. This reduced cognitive load, improved accessibility for a seller base that skews older, and made the form easier to complete from top to bottom without losing your place.</p>
+                  <div class="cs-img-placeholder" role="img" aria-label="Create and Edit Listing Form">Create and Edit Listing Form</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__trigger" aria-expanded="false" aria-controls="decision-3-body">
+                <span><span class="accordion__decision-num">DECISION 3:</span> First-time user tour</span>
+                <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"/>
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+              </button>
+              <div class="accordion__body" id="decision-3-body" role="region" aria-hidden="true">
+                <div class="accordion__body-inner">
+                  <p class="cs-body" style="margin-top: 0;">Introducing a brand new system to sellers who had been using HomeBase or the old online tool for years carried real onboarding risk. I proposed a first-time user tour to walk new and migrating sellers through the key features on their first visit. This was a proactive design initiative rather than a reaction to feedback, borrowing a pattern common in modern SaaS products to reduce friction at the most critical moment: a seller's very first interaction with the new tool.</p>
+                  <div class="cs-img-placeholder" role="img" aria-label="First-Time User Tour">First-Time User Tour</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ====== SECTION 6: FINAL DESIGN ====== -->
+        <section class="cs-section" id="final-design" aria-labelledby="final-design-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
+          <span class="cs-section-label">Final Design</span>
+          <h2 class="cs-h2" id="final-design-heading">A unified, modern inventory management experience</h2>
+
+          <div class="carousel" aria-label="Final design carousel">
+            <div class="carousel__track-wrapper">
+              <div class="carousel__track">
+                <div class="carousel__slide">
+                  <div class="cs-img-placeholder" role="img" aria-label="Manage Listings">Manage Listings</div>
+                  <p class="carousel__slide-label">Manage Listings</p>
+                </div>
+                <div class="carousel__slide">
+                  <div class="cs-img-placeholder" role="img" aria-label="Bulk Edit Page">Bulk Edit Page</div>
+                  <p class="carousel__slide-label">Bulk Edit Page</p>
+                </div>
+                <div class="carousel__slide">
+                  <div class="cs-img-placeholder" role="img" aria-label="Create Listing">Create Listing</div>
+                  <p class="carousel__slide-label">Create Listing</p>
+                </div>
+                <div class="carousel__slide">
+                  <div class="cs-img-placeholder" role="img" aria-label="Edit Listing">Edit Listing</div>
+                  <p class="carousel__slide-label">Edit Listing</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel__btn carousel__btn--prev" aria-label="Previous slide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <button class="carousel__btn carousel__btn--next" aria-label="Next slide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+            <div class="carousel__dots" role="tablist" aria-label="Carousel slides">
+              <button class="carousel__dot carousel__dot--active" role="tab" aria-label="Slide 1" aria-selected="true"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 2" aria-selected="false"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 3" aria-selected="false"></button>
+              <button class="carousel__dot" role="tab" aria-label="Slide 4" aria-selected="false"></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====== SECTION 7: OUTCOME & REFLECTION ====== -->
+        <section class="cs-section" id="outcome" aria-labelledby="outcome-heading">
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__diamond">◆</span>
+            <span class="divider__line"></span>
+          </div>
+          <span class="cs-section-label">Outcome &amp; Reflection</span>
+          <h2 class="cs-h2" id="outcome-heading">From 30 sellers to open beta, and still growing</h2>
+
+          <div class="stats-row">
+            <div class="stat-item">
+              <p class="stat-item__number">30</p>
+              <p class="stat-item__label">Closed beta launch</p>
+            </div>
+            <div class="stat-item">
+              <p class="stat-item__number">200</p>
+              <p class="stat-item__label">Scaled beta sellers</p>
+            </div>
+            <div class="stat-item">
+              <p class="stat-item__number">Open Beta</p>
+              <p class="stat-item__label">Now live to all sellers</p>
+            </div>
+          </div>
+
+          <p class="cs-body">The closed beta launched with 30 sellers, scaled to 200, and is now live to all AbeBooks sellers as an open beta. Feedback consistently praised the improved speed, clarity, and image management tools across seller types. The closed-beta research report described the new system as a significant improvement over the previous version, with sellers calling out the bulk editing flow and modern UI as standout upgrades.</p>
+
+          <p class="cs-body">This project taught me what it means to lead through ambiguity. I stepped into a senior-level scope as a mid-level designer, held the project together through three PM transitions, and delivered a product that sellers are still using and that continues to evolve. The biggest lesson was that ownership is not given, it is built through consistency, communication, and a willingness to make the call when no one else will. The Manage Listings page in particular remains one of the things I am most proud of in my design career.</p>
+        </section>
+
+      </article>
+    </div>
+  </main>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__copy">&#169; Leart Maloku 2026</p>
+      <a href="mailto:hello@leartmaloku.com" class="footer__contact">Contact me</a>
+    </div>
+  </footer>
+
+  <script>
+    /* ============================================================
+       Scroll Spy
+       ============================================================ */
+    (function () {
+      const sections = document.querySelectorAll('.cs-section');
+      const links = document.querySelectorAll('.sidebar-nav__link');
+
+      function setActive(id) {
+        links.forEach(function (link) {
+          const isActive = link.getAttribute('href') === '#' + id;
+          link.classList.toggle('sidebar-nav__link--active', isActive);
+        });
+      }
+
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            setActive(entry.target.id);
+          }
+        });
+      }, { rootMargin: '-20% 0px -70% 0px' });
+
+      sections.forEach(function (section) {
+        observer.observe(section);
+      });
+    })();
+
+    /* ============================================================
+       Sidebar Smooth Scroll
+       ============================================================ */
+    document.querySelectorAll('.sidebar-nav__link').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        var href = link.getAttribute('href');
+        if (href && href.startsWith('#')) {
+          e.preventDefault();
+          var target = document.querySelector(href);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+        }
+      });
+    });
+
+    /* ============================================================
+       Accordion
+       ============================================================ */
+    (function () {
+      var triggers = document.querySelectorAll('.accordion__trigger');
+
+      triggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var item = trigger.closest('.accordion__item');
+          var isOpen = item.classList.contains('accordion__item--open');
+          var accordion = item.closest('.accordion');
+          var bodyId = trigger.getAttribute('aria-controls');
+          var body = bodyId ? document.getElementById(bodyId) : null;
+
+          // Close all items in this accordion
+          accordion.querySelectorAll('.accordion__item').forEach(function (sibling) {
+            sibling.classList.remove('accordion__item--open');
+            var sibTrigger = sibling.querySelector('.accordion__trigger');
+            var sibBodyId = sibTrigger ? sibTrigger.getAttribute('aria-controls') : null;
+            var sibBody = sibBodyId ? document.getElementById(sibBodyId) : null;
+            if (sibTrigger) sibTrigger.setAttribute('aria-expanded', 'false');
+            if (sibBody) sibBody.setAttribute('aria-hidden', 'true');
+          });
+
+          // Open this item if it was closed
+          if (!isOpen) {
+            item.classList.add('accordion__item--open');
+            trigger.setAttribute('aria-expanded', 'true');
+            if (body) body.setAttribute('aria-hidden', 'false');
+          }
+        });
+      });
+    })();
+
+    /* ============================================================
+       Carousel
+       ============================================================ */
+    function initCarousel(el) {
+      var track = el.querySelector('.carousel__track');
+      var slides = el.querySelectorAll('.carousel__slide');
+      var dots = el.querySelectorAll('.carousel__dot');
+      var current = 0;
+
+      function goTo(n) {
+        current = ((n % slides.length) + slides.length) % slides.length;
+        track.style.transform = 'translateX(-' + (current * 100) + '%)';
+        dots.forEach(function (dot, i) {
+          var active = i === current;
+          dot.classList.toggle('carousel__dot--active', active);
+          dot.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+      }
+
+      var prevBtn = el.querySelector('.carousel__btn--prev');
+      var nextBtn = el.querySelector('.carousel__btn--next');
+      if (prevBtn) prevBtn.addEventListener('click', function () { goTo(current - 1); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { goTo(current + 1); });
+      dots.forEach(function (dot, i) {
+        dot.addEventListener('click', function () { goTo(i); });
+      });
+
+      goTo(0);
+    }
+
+    document.querySelectorAll('.carousel').forEach(initCarousel);
+  </script>
+
+</body>
+</html>
