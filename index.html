@@ -6,180 +6,182 @@
   <title>Leart Maloku — UX &amp; Product Designer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
 
-  <!-- ====== NAV ====== -->
-  <header class="nav">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__logo" aria-label="Leart Maloku home">
-        LM<span class="nav__logo-dot">.</span>
-      </a>
-      <nav class="nav__links" aria-label="Primary navigation">
-        <a href="work/" class="nav__link">Work</a>
-        <a href="about.html" class="nav__link">About</a>
-        <a href="resume.pdf" class="nav__link" target="_blank" rel="noopener">Resume</a>
-      </nav>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__logo">Leart Maloku<span>.</span></div>
+    <div class="nav__links">
+      <a href="#work" class="nav__link">Work</a>
+      <a href="#about" class="nav__link">About</a>
+      <a href="mailto:leartmaloku98@gmail.com" class="nav__link nav__resume">Get in touch</a>
     </div>
-  </header>
+  </nav>
 
-  <main>
+  <!-- HERO -->
+  <section class="hero" aria-label="Introduction">
+    <h1 class="hero__headline">
+      Designing<br>
+      for <em>systems</em><br>
+      <span class="sans">that matter.</span>
+    </h1>
+    <p class="hero__desc">
+      I turn <strong>complex, high-stakes tools</strong> into experiences people
+      actually want to use — for the sellers who make e-commerce run.
+    </p>
+    <span class="hero__handwriting" aria-hidden="true">who i am</span>
+  </section>
 
-    <!-- ====== HERO ====== -->
-    <section class="hero" aria-label="Introduction">
-      <div class="hero__inner">
-
-        <div class="section-label" aria-hidden="true">
-          <span class="section-label__rule"></span>
-          <span class="section-label__text">UX &amp; Product Designer</span>
-        </div>
-        <h1 class="hero__name">
-          <span class="hero__name-first">Leart</span>
-          <span class="hero__name-last">Maloku</span>
-        </h1>
-        <div class="hero__bio">
-          <p class="hero__bio-role">Designer at <strong class="hero__bio-company">AbeBooks, an Amazon company</strong></p>
-          <p class="hero__bio-tagline">I craft intuitive digital experiences for complex systems.</p>
-        </div>
-
+  <!-- WORK -->
+  <section class="work" id="work" aria-labelledby="work-label">
+    <div class="work__inner">
+      <div class="section-label" id="work-label">
+        <span class="section-label__rule"></span>
+        <span class="section-label__text">Selected Work</span>
       </div>
-    </section>
 
-    <!-- ====== SELECTED WORK ====== -->
-    <section class="work" id="work" aria-labelledby="work-heading">
-      <div class="work__inner">
-        <div class="section-label" id="work-heading">
-          <span class="section-label__rule"></span>
-          <span class="section-label__text">Selected Work</span>
+      <!-- Project 01 — One Page Checkout -->
+      <div class="project project--link">
+        <div class="project__meta">
+          <div class="project__company">AbeBooks · Amazon</div>
+          <h2 class="project__title">One Page Checkout</h2>
+          <p class="project__desc">Modernizing AbeBooks' legacy 3-step checkout into a seamless single-page experience, improving mobile conversion, accessibility, and buyer trust.</p>
+          <div class="project__tags">
+            <span class="project__tag">E-Commerce</span>
+            <span class="project__tag">B2C</span>
+          </div>
+          <div class="project__stats">
+            <div>
+              <div class="project__stat-value">+14%</div>
+              <div class="project__stat-label">Mobile Conversion</div>
+            </div>
+            <div>
+              <div class="project__stat-value">$3M</div>
+              <div class="project__stat-label">GMS Impact</div>
+            </div>
+          </div>
+          <div class="project__actions">
+            <a href="work/one-page-checkout/" class="btn-primary">View Case Study</a>
+          </div>
         </div>
-
-        <ol class="work__grid">
-
-          <li class="project-card">
-            <a href="work/one-page-checkout/index.html" class="project-card__link" aria-label="One Page Checkout — view case study">
-              <div class="project-card__thumbnail">
-                <div class="project-card__placeholder">
-                  <svg class="project-card__placeholder-icon" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="3" width="18" height="18" rx="2"/>
-                    <circle cx="8.5" cy="8.5" r="1.5"/>
-                    <polyline points="21 15 16 10 5 21"/>
-                  </svg>
-                  <span class="project-card__placeholder-label">One Page Checkout project thumbnail</span>
-                </div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__header">
-                  <h2 class="project-card__title">One Page Checkout</h2>
-                  <img src="Icons/arrow-up.png" alt="" aria-hidden="true" class="project-card__arrow" />
-                </div>
-                <ul class="project-card__tags" aria-label="Tags">
-                  <li class="project-card__tag">E-Commerce</li>
-                  <li class="project-card__tag">B2C</li>
-                </ul>
-                <p class="project-card__desc">
-                  Modernizing the checkout flow by consolidating three steps into one seamless experience, improving mobile conversion and accessibility.
-                </p>
-              </div>
-            </a>
-          </li>
-
-          <li class="project-card">
-            <a href="work/inventory-management/index.html" class="project-card__link" aria-label="Inventory Management — view case study">
-              <div class="project-card__thumbnail">
-                <div class="project-card__placeholder">
-                  <svg class="project-card__placeholder-icon" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="3" width="18" height="18" rx="2"/>
-                    <circle cx="8.5" cy="8.5" r="1.5"/>
-                    <polyline points="21 15 16 10 5 21"/>
-                  </svg>
-                  <span class="project-card__placeholder-label">Inventory Management project thumbnail</span>
-                </div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__header">
-                  <h2 class="project-card__title">Inventory Management</h2>
-                  <img src="Icons/arrow-up.png" alt="" aria-hidden="true" class="project-card__arrow" />
-                </div>
-                <ul class="project-card__tags" aria-label="Tags">
-                  <li class="project-card__tag">Data Management</li>
-                  <li class="project-card__tag">Enterprise</li>
-                </ul>
-                <p class="project-card__desc">
-                  Rebuilding AbeBooks' aging online inventory management system to unify seller workflows, modernize the experience, and support migration from legacy tools.
-                </p>
-              </div>
-            </a>
-          </li>
-
-          <li class="project-card">
-            <a href="work/fee-models/index.html" class="project-card__link" aria-label="Fee Models — view case study">
-              <div class="project-card__thumbnail">
-                <div class="project-card__placeholder">
-                  <svg class="project-card__placeholder-icon" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="3" width="18" height="18" rx="2"/>
-                    <circle cx="8.5" cy="8.5" r="1.5"/>
-                    <polyline points="21 15 16 10 5 21"/>
-                  </svg>
-                  <span class="project-card__placeholder-label">Fee Models project thumbnail</span>
-                </div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__header">
-                  <h2 class="project-card__title">Fee Models</h2>
-                  <img src="Icons/arrow-up.png" alt="" aria-hidden="true" class="project-card__arrow" />
-                </div>
-                <ul class="project-card__tags" aria-label="Tags">
-                  <li class="project-card__tag">B2C</li>
-                  <li class="project-card__tag">0 to 1</li>
-                </ul>
-                <p class="project-card__desc">
-                  Simplifying the entire online inventory workflow for independent booksellers with bulk editing capabilities and cloud-based management systems.
-                </p>
-              </div>
-            </a>
-          </li>
-
-          <li class="project-card">
-            <a href="work/vendor-catalogs/index.html" class="project-card__link" aria-label="Vendor Catalogs — view case study">
-              <div class="project-card__thumbnail">
-                <div class="project-card__placeholder">
-                  <svg class="project-card__placeholder-icon" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="3" width="18" height="18" rx="2"/>
-                    <circle cx="8.5" cy="8.5" r="1.5"/>
-                    <polyline points="21 15 16 10 5 21"/>
-                  </svg>
-                  <span class="project-card__placeholder-label">Vendor Catalogs project thumbnail</span>
-                </div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__header">
-                  <h2 class="project-card__title">Vendor Catalogs</h2>
-                  <img src="Icons/arrow-up.png" alt="" aria-hidden="true" class="project-card__arrow" />
-                </div>
-                <ul class="project-card__tags" aria-label="Tags">
-                  <li class="project-card__tag">Enterprise</li>
-                  <li class="project-card__tag">Complex Workflows</li>
-                </ul>
-                <p class="project-card__desc">
-                  Simplifying the entire online inventory workflow for independent booksellers with bulk editing capabilities and cloud-based management systems.
-                </p>
-              </div>
-            </a>
-          </li>
-
-        </ol>
+        <div class="project__img-wrap">
+          <img src="work/one-page-checkout/images/checkout_clean.png" alt="One Page Checkout" class="project__img" />
+        </div>
       </div>
-    </section>
 
-  </main>
+      <!-- Project 02 — Inventory Management -->
+      <div class="project project--link">
+        <div class="project__meta">
+          <div class="project__company">AbeBooks · Amazon</div>
+          <h2 class="project__title">Inventory Management</h2>
+          <p class="project__desc">Rebuilding AbeBooks' aging online inventory management system to modernize the seller experience, reduce friction for sellers managing thousands of listings, and support migration from legacy tools.</p>
+          <div class="project__tags">
+            <span class="project__tag">Data Management</span>
+            <span class="project__tag">Enterprise</span>
+          </div>
+          <div class="project__stats">
+            <div>
+              <div class="project__stat-value">40k+</div>
+              <div class="project__stat-label">Sellers Impacted</div>
+            </div>
+            <div>
+              <div class="project__stat-value">4 mo.</div>
+              <div class="project__stat-label">Timeline</div>
+            </div>
+          </div>
+          <div class="project__actions">
+            <a href="#" class="btn-primary">View Case Study</a>
+          </div>
+        </div>
+        <div class="project__img-wrap">
+          <div class="project__img-placeholder">Case Study Coming Soon</div>
+        </div>
+      </div>
 
-  <!-- ====== FOOTER ====== -->
+      <!-- Project 03 — Selling Plans (WIP) -->
+      <div class="project project--wip">
+        <div class="project__meta">
+          <div class="project__company">AbeBooks · Amazon</div>
+          <h2 class="project__title">Selling Plans</h2>
+          <p class="project__desc">Introducing AbeBooks' first multi-tier fee structure, lowering the barrier to entry for new sellers and designing the end-to-end experience for plan selection and switching.</p>
+          <div class="project__tags">
+            <span class="project__tag">B2C</span>
+            <span class="project__tag">0 to 1</span>
+            <span class="project__tag">Coming Soon</span>
+          </div>
+        </div>
+        <div class="project__img-wrap">
+          <div class="project__img-placeholder">Coming Soon</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" aria-label="About me">
+    <div class="about__inner">
+      <h2 class="about__heading">About <em>me.</em></h2>
+      <div class="about__card">
+        <div class="about__photo-col">
+          <img src="assets/profile_photo.jpeg" alt="Leart Maloku" class="about__photo" />
+          <div class="about__socials">
+            <a href="https://www.linkedin.com/in/leartmaloku/" target="_blank" rel="noopener" class="about__social-icon" aria-label="LinkedIn">in</a>
+            <a href="mailto:leartmaloku98@gmail.com" class="about__social-icon" aria-label="Email">✉</a>
+          </div>
+        </div>
+        <div class="about__text-col">
+          <h3 class="about__greeting">Hi, I'm Leart</h3>
+          <p class="about__bio">
+            I'm the designer who asks, <em>"What problem does this actually solve?"</em> before opening Figma. Albanian-Canadian, based in Victoria BC — I studied cognitive science before pivoting to design, which means I spend a lot of time thinking about the gap between how people expect things to work and how they actually do.
+          </p>
+          <p class="about__bio">
+            I work best at the intersection of ambiguity and urgency — complex systems with real stakes, where getting it wrong has consequences. Currently building the next generation of seller tools at AbeBooks.
+          </p>
+          <div class="about__signature">Leart Maloku</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <div class="testimonials">
+    <div class="testimonials__inner">
+      <div class="testimonials__label">What people say</div>
+      <div class="testimonials__grid">
+        <div class="testimonial">
+          <blockquote>"Leart is a joy to have on the team and always brings a positive attitude to every meeting, but what truly sets Leart apart is an unwavering commitment to crafting designs that resonate with users, making each step of the journey an enjoyable and meaningful experience. His thoughtfulness and attention to detail are evident in every project, creating user interfaces that are both user-friendly and aesthetically pleasing."</blockquote>
+          <div class="testimonial__person">
+            <div class="testimonial__name">Chels Scantland</div>
+            <div class="testimonial__role">Marketing Specialist · Edee Care</div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <blockquote>"Leart joined our team as a UX intern and quickly became a key contributor to projects and initiatives. He worked closely with Product Managers and Software Engineers throughout our organization and brought a fresh take on solving customer problems. Leart required minimal guidance and delivered independently. He would be an asset to any team and I would welcome him back to my team any day."</blockquote>
+          <div class="testimonial__person">
+            <div class="testimonial__name">Michele Macklin</div>
+            <div class="testimonial__role">Product Leader · AbeBooks</div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <blockquote>"Leart worked as a primary UX POC for some of the key initiatives of AbeBooks and BookFinder teams. His diligence and attention to detail was paramount in ensuring that both business stakeholders and tech teams understand the overall CX flows easily. His sense of ownership and willingness to work through multiple iterations was key in product development and launch."</blockquote>
+          <div class="testimonial__person">
+            <div class="testimonial__name">Harinee Chandrasekhar</div>
+            <div class="testimonial__role">Product Manager · Amazon</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
   <footer class="footer">
     <div class="footer__inner">
       <p class="footer__copy">&#169; Leart Maloku 2026</p>
-      <a href="mailto:hello@leartmaloku.com" class="footer__contact">Contact me</a>
+      <a href="mailto:leartmaloku98@gmail.com" class="footer__contact">leartmaloku98@gmail.com</a>
     </div>
   </footer>
 
