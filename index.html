@@ -30,9 +30,10 @@
     </h1>
     <p class="hero__desc">
       I turn <strong>complex, high-stakes tools</strong> into experiences people
-      actually want to use — for the sellers who make e-commerce run.
+      actually want to use. I'm currently focused on building delightful
+      experiences throughout e-commerce, for customers and sellers.
     </p>
-    <span class="hero__handwriting" aria-hidden="true">who i am</span>
+    <a href="#about" class="hero__handwriting" aria-label="Jump to About Me section">who i am</a>
   </section>
 
   <!-- WORK -->
@@ -73,7 +74,7 @@
       </a>
 
       <!-- Project 02 — Inventory Management -->
-      <div class="project project--link">
+      <a href="work/inventory-management/index.html" class="project project--link">
         <div class="project__meta">
           <div class="project__company">AbeBooks · Amazon</div>
           <h2 class="project__title">Inventory Management</h2>
@@ -93,13 +94,13 @@
             </div>
           </div>
           <div class="project__actions">
-            <a href="#" class="btn-primary">View Case Study</a>
+            <span class="btn-primary">View Case Study</span>
           </div>
         </div>
         <div class="project__img-wrap">
-          <div class="project__img-placeholder">Case Study Coming Soon</div>
+          <img src="work/inventory-management/images/hero_image.png" alt="Inventory Management" class="project__img" style="object-position: left;" />
         </div>
-      </div>
+      </a>
 
       <!-- Project 03 — Selling Plans (WIP) -->
       <div class="project project--wip">
@@ -130,17 +131,44 @@
           <img src="assets/profile_photo.jpeg" alt="Leart Maloku" class="about__photo" />
           <div class="about__socials">
             <a href="https://www.linkedin.com/in/leartmaloku/" target="_blank" rel="noopener" class="about__social-icon" aria-label="LinkedIn">in</a>
-            <a href="mailto:leartmaloku98@gmail.com" class="about__social-icon" aria-label="Email">✉</a>
           </div>
         </div>
         <div class="about__text-col">
           <h3 class="about__greeting">Hi, I'm Leart</h3>
-          <p class="about__bio">
-            I'm the designer who asks, <em>"What problem does this actually solve?"</em> before opening Figma. Albanian-Canadian, based in Victoria BC — I studied cognitive science before pivoting to design, which means I spend a lot of time thinking about the gap between how people expect things to work and how they actually do.
-          </p>
-          <p class="about__bio">
-            I work best at the intersection of ambiguity and urgency — complex systems with real stakes, where getting it wrong has consequences. Currently building the next generation of seller tools at AbeBooks.
-          </p>
+
+          <div class="about__bio-carousel">
+            <div class="about__bio-track">
+              <div class="about__bio-page about__bio-page--active">
+                <p class="about__bio">
+                  I'm a product designer with 4+ years of experience designing delightful, intuitive experiences across a highly established and reputable e-commerce marketplace.
+                </p>
+                <p class="about__bio">
+                  I started my journey into design after completing a bachelor's degree in Business from UBC, knowing I didn't want to crunch numbers all day. I wanted to tap into the spark and creativity I'd been itching to use since I was young. I've always had a passion for turning the ideas in my head into something real. It wasn't until I was introduced to the principles of UX design, and its place in the product management lifecycle, that I realized my passion and my skills could finally work in harmony.
+                </p>
+              </div>
+              <div class="about__bio-page">
+                <p class="about__bio">
+                  I approach design entirely from the user's point of view. I put myself in their shoes and ask, <em>"How does this need to work so I don't even have to think about what I'm doing?"</em> I stay curious by talking to real users and learning how they interact with computers and phones. I believe everyone has their own story, and that's really what drives my passion for creating delightful experiences.
+                </p>
+                <p class="about__bio">
+                  What I'm really bullish on right now is, unsurprisingly, AI. Contrary to the common belief that it'll take over and make our lives worse, I believe there's real opportunity to leverage it to make our world a better place. For me, that starts with using it to build quick, easy-to-understand, and beautiful user experiences.
+                </p>
+              </div>
+            </div>
+            <div class="about__bio-nav">
+              <button class="about__bio-btn about__bio-btn--prev" aria-label="Previous">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <div class="about__bio-dots" role="tablist" aria-label="Bio pages">
+                <button class="about__bio-dot about__bio-dot--active" role="tab" aria-label="Page 1" aria-selected="true"></button>
+                <button class="about__bio-dot" role="tab" aria-label="Page 2" aria-selected="false"></button>
+              </div>
+              <button class="about__bio-btn about__bio-btn--next" aria-label="Next">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+          </div>
+
           <div class="about__signature">Leart Maloku</div>
         </div>
       </div>
@@ -184,6 +212,40 @@
       <a href="mailto:leartmaloku98@gmail.com" class="footer__contact">leartmaloku98@gmail.com</a>
     </div>
   </footer>
+
+  <script>
+    /* ============================================================
+       About Bio Pagination
+       ============================================================ */
+    (function () {
+      var carousel = document.querySelector('.about__bio-carousel');
+      if (!carousel) return;
+
+      var pages = carousel.querySelectorAll('.about__bio-page');
+      var dots = carousel.querySelectorAll('.about__bio-dot');
+      var prevBtn = carousel.querySelector('.about__bio-btn--prev');
+      var nextBtn = carousel.querySelector('.about__bio-btn--next');
+      var current = 0;
+
+      function goTo(n) {
+        current = ((n % pages.length) + pages.length) % pages.length;
+        pages.forEach(function (page, i) {
+          page.classList.toggle('about__bio-page--active', i === current);
+        });
+        dots.forEach(function (dot, i) {
+          var active = i === current;
+          dot.classList.toggle('about__bio-dot--active', active);
+          dot.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+      }
+
+      if (prevBtn) prevBtn.addEventListener('click', function () { goTo(current - 1); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { goTo(current + 1); });
+      dots.forEach(function (dot, i) {
+        dot.addEventListener('click', function () { goTo(i); });
+      });
+    })();
+  </script>
 
 </body>
 </html>

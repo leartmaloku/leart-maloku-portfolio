@@ -8,38 +8,18 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../css/styles.css" />
-  <style>
-    .cs-img-placeholder {
-      background: #1a1a1a;
-      border: 1px dashed #2e2e2e;
-      border-radius: 6px;
-      min-height: 300px;
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #4a4a4a;
-      font-size: 0.75rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-  </style>
 </head>
 <body>
 
-  <!-- ====== NAV ====== -->
-  <header class="nav">
-    <div class="nav__inner">
-      <a href="../../index.html" class="nav__logo" aria-label="Leart Maloku home">
-        LM<span class="nav__logo-dot">.</span>
-      </a>
-      <nav class="nav__links" aria-label="Primary navigation">
-        <a href="../../index.html#work" class="nav__link">Work</a>
-        <a href="../../about.html" class="nav__link">About</a>
-        <a href="../../resume.pdf" class="nav__link" target="_blank" rel="noopener">Resume</a>
-      </nav>
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="../../index.html" class="nav__logo">Leart Maloku<span>.</span></a>
+    <div class="nav__links">
+      <a href="../../index.html#work" class="nav__link">Work</a>
+      <a href="../../index.html#about" class="nav__link">About</a>
+      <a href="mailto:leartmaloku98@gmail.com" class="nav__link nav__resume">Get in touch</a>
     </div>
-  </header>
+  </nav>
 
   <main>
     <div class="case-study-wrapper">
@@ -76,7 +56,7 @@
             </div>
             <div class="meta-grid__item">
               <p class="meta-grid__label">Timeline</p>
-              <p class="meta-grid__value">7 Months</p>
+              <p class="meta-grid__value">4 Months</p>
             </div>
             <div class="meta-grid__item">
               <p class="meta-grid__label">Team</p>
@@ -88,11 +68,13 @@
             </div>
           </div>
 
-          <div class="cs-img-placeholder" role="img" aria-label="Final Design Hero Image">Final Design Hero Image</div>
+          <button class="lightbox-trigger" aria-label="View full size hero image" data-lightbox="hero-lightbox">
+            <img src="images/hero_image.png" alt="Inventory Management — Manage Listings and Edit Listing, final design" class="cs-hero-img" />
+          </button>
 
           <p class="cs-body">AbeBooks is an Amazon-owned marketplace connecting buyers with independent booksellers across 50+ countries. Sellers manage their inventory through a variety of tools. Some use HomeBase, a legacy desktop application. Others use third-party inventory management software and upload files directly to AbeBooks. And some manage their inventory entirely through AbeBooks' online system. It was this online system that was the focus of this project. It was old, limiting, and overdue for a rebuild. The goal was to improve it for existing users, create a compelling reason for HomeBase sellers to migrate online, and better support sellers who use third-party tools alongside our platform.</p>
 
-          <p class="cs-body">This project was originally scoped for a senior designer on our team. When they left, I took it on as a mid-level designer, functioning as the de-facto project lead during a period of significant PM instability. Over roughly 7 months, I ran design reviews with the engineering team, maintained project vision through three PM transitions, conducted two rounds of user research, and delivered a modernized inventory management experience that is still evolving today. It remains one of the projects I am most proud of.</p>
+          <p class="cs-body">This project was originally scoped for a senior designer on our team. When they left, I took it on as a mid-level designer, functioning as the de-facto project lead during a period of significant PM instability. Over roughly 4 months, I ran design reviews with the engineering team, maintained project vision through three PM transitions, conducted two rounds of user research, and delivered a modernized inventory management experience that is still evolving today. It remains one of the projects I am most proud of.</p>
         </section>
 
         <!-- ====== SECTION 2: THE CHALLENGE ====== -->
@@ -127,15 +109,21 @@
             <div class="carousel__track-wrapper">
               <div class="carousel__track">
                 <div class="carousel__slide">
-                  <div class="cs-img-placeholder" role="img" aria-label="Find Listing Page">Find Listing Page</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Find Listing Page" data-lightbox="lightbox-old-find">
+                    <img src="images/find_listings.png" alt="Old inventory management — Find Listing Page" class="cs-carousel-img" />
+                  </button>
                   <p class="carousel__slide-label">Find Listing Page</p>
                 </div>
                 <div class="carousel__slide">
-                  <div class="cs-img-placeholder" role="img" aria-label="Manage Listings Page">Manage Listings Page</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Manage Listings Page" data-lightbox="lightbox-old-manage">
+                    <img src="images/results.png" alt="Old inventory management — Listing Results Page" class="cs-carousel-img" />
+                  </button>
                   <p class="carousel__slide-label">Manage Listings Page</p>
                 </div>
                 <div class="carousel__slide">
-                  <div class="cs-img-placeholder" role="img" aria-label="Create Listing Page">Create Listing Page</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Create Listing Page" data-lightbox="lightbox-old-create">
+                    <img src="images/add_listing.png" alt="Old inventory management — Add Listing Page" class="cs-carousel-img" />
+                  </button>
                   <p class="carousel__slide-label">Create Listing Page</p>
                 </div>
               </div>
@@ -154,36 +142,6 @@
               <button class="carousel__dot carousel__dot--active" role="tab" aria-label="Slide 1" aria-selected="true"></button>
               <button class="carousel__dot" role="tab" aria-label="Slide 2" aria-selected="false"></button>
               <button class="carousel__dot" role="tab" aria-label="Slide 3" aria-selected="false"></button>
-            </div>
-          </div>
-
-          <div class="feedback-block" aria-label="Seller feedback">
-            <div class="feedback-quote">
-              <div class="feedback-quote__avatar" aria-hidden="true">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
-                  <circle cx="12" cy="7" r="4"/>
-                </svg>
-              </div>
-              <blockquote class="feedback-quote__text">"[Placeholder: seller quote about old system]"</blockquote>
-            </div>
-            <div class="feedback-quote">
-              <div class="feedback-quote__avatar" aria-hidden="true">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
-                  <circle cx="12" cy="7" r="4"/>
-                </svg>
-              </div>
-              <blockquote class="feedback-quote__text">"[Placeholder: seller quote about old system]"</blockquote>
-            </div>
-            <div class="feedback-quote">
-              <div class="feedback-quote__avatar" aria-hidden="true">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
-                  <circle cx="12" cy="7" r="4"/>
-                </svg>
-              </div>
-              <blockquote class="feedback-quote__text">"[Placeholder: seller quote about old system]"</blockquote>
             </div>
           </div>
         </section>
@@ -208,15 +166,21 @@
             <div class="carousel__track-wrapper">
               <div class="carousel__track">
                 <div class="carousel__slide">
-                  <div class="cs-img-placeholder" role="img" aria-label="Manage Listings">Manage Listings</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Manage Listings mockup" data-lightbox="lightbox-mockup-manage">
+                    <img src="images/mockup_manage_listings.png" alt="Early mockup — Manage Listings" class="cs-carousel-img" />
+                  </button>
                   <p class="carousel__slide-label">Manage Listings</p>
                 </div>
                 <div class="carousel__slide">
-                  <div class="cs-img-placeholder" role="img" aria-label="Create and Edit Listing">Create and Edit Listing</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Create and Edit Listing mockup" data-lightbox="lightbox-mockup-create">
+                    <img src="images/mockup_create_listing.png" alt="Early mockup — Create and Edit Listing" class="cs-carousel-img" />
+                  </button>
                   <p class="carousel__slide-label">Create and Edit Listing</p>
                 </div>
                 <div class="carousel__slide">
-                  <div class="cs-img-placeholder" role="img" aria-label="Bulk Edit">Bulk Edit</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Bulk Edit mockup" data-lightbox="lightbox-mockup-bulk">
+                    <img src="images/mockup_bulk_edit.png" alt="Early mockup — Bulk Edit" class="cs-carousel-img" />
+                  </button>
                   <p class="carousel__slide-label">Bulk Edit</p>
                 </div>
               </div>
@@ -300,7 +264,7 @@
                   <circle cx="12" cy="7" r="4"/>
                 </svg>
               </div>
-              <blockquote class="feedback-quote__text">"I don't know what suppressed means."</blockquote>
+              <blockquote class="feedback-quote__text">"I don't full understand all of the statuses and what they mean. For example, what does suppressed mean? Also, what do unpublished changes represent?"</blockquote>
             </div>
             <div class="feedback-quote">
               <div class="feedback-quote__avatar" aria-hidden="true">
@@ -309,7 +273,7 @@
                   <circle cx="12" cy="7" r="4"/>
                 </svg>
               </div>
-              <blockquote class="feedback-quote__text">"Why is something suppressed?"</blockquote>
+              <blockquote class="feedback-quote__text">"The design is quite simplistic. I want something more data-heavy, something that tells me how to price my items and what a competitive price would be. Data like this would be highly important to me."</blockquote>
             </div>
             <div class="feedback-quote">
               <div class="feedback-quote__avatar" aria-hidden="true">
@@ -381,7 +345,9 @@
               <div class="accordion__body" id="decision-1-body" role="region">
                 <div class="accordion__body-inner">
                   <p class="cs-body" style="margin-top: 0;">The original approach kept bulk editing within the Manage Listings page itself. After back and forth with my manager and the technical team, I made the case for a dedicated Bulk Edit page. A panel or inline approach would feel cramped for sellers managing hundreds or thousands of listings. A full dedicated page gave sellers the space to see their listings clearly, make inline edits across multiple fields simultaneously, and review changes before publishing. The pattern was inspired by eBay and Shopify and worked similarly to a spreadsheet, which was a workflow many sellers already understood.</p>
-                  <div class="cs-img-placeholder" role="img" aria-label="Bulk Edit Page">Bulk Edit Page</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Bulk Edit Page" data-lightbox="lightbox-decision-1">
+                    <img src="images/bulk_edit_1.png" alt="Decision 1 — Dedicated Bulk Edit page" class="cs-accordion-img" />
+                  </button>
                 </div>
               </div>
             </div>
@@ -397,7 +363,9 @@
               <div class="accordion__body" id="decision-2-body" role="region" aria-hidden="true">
                 <div class="accordion__body-inner">
                   <p class="cs-body" style="margin-top: 0;">The legacy Create Listing form used a two-column layout that spread fields across the page in a way that was hard to follow and prone to input errors. I replaced it with a single-column layout with sticky left navigation that let sellers jump directly to any section. This reduced cognitive load, improved accessibility for a seller base that skews older, and made the form easier to complete from top to bottom without losing your place.</p>
-                  <div class="cs-img-placeholder" role="img" aria-label="Create and Edit Listing Form">Create and Edit Listing Form</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Create and Edit Listing Form" data-lightbox="lightbox-decision-2">
+                    <img src="images/listing_editor_1.png" alt="Decision 2 — Single-column Create and Edit Listing form" class="cs-accordion-img" />
+                  </button>
                 </div>
               </div>
             </div>
@@ -413,7 +381,9 @@
               <div class="accordion__body" id="decision-3-body" role="region" aria-hidden="true">
                 <div class="accordion__body-inner">
                   <p class="cs-body" style="margin-top: 0;">Introducing a brand new system to sellers who had been using HomeBase or the old online tool for years carried real onboarding risk. I proposed a first-time user tour to walk new and migrating sellers through the key features on their first visit. This was a proactive design initiative rather than a reaction to feedback, borrowing a pattern common in modern SaaS products to reduce friction at the most critical moment: a seller's very first interaction with the new tool.</p>
-                  <div class="cs-img-placeholder" role="img" aria-label="First-Time User Tour">First-Time User Tour</div>
+                  <button class="lightbox-trigger" aria-label="View full size: First-Time User Tour" data-lightbox="lightbox-decision-3">
+                    <img src="images/welcome_modal.png" alt="Decision 3 — First-time user welcome modal" class="cs-accordion-img" />
+                  </button>
                 </div>
               </div>
             </div>
@@ -435,19 +405,27 @@
             <div class="carousel__track-wrapper">
               <div class="carousel__track">
                 <div class="carousel__slide">
-                  <div class="cs-img-placeholder" role="img" aria-label="Manage Listings">Manage Listings</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Manage Listings" data-lightbox="lightbox-final-manage">
+                    <img src="images/final_manage_listings.png" alt="Final design — Manage Listings" class="cs-carousel-img" />
+                  </button>
                   <p class="carousel__slide-label">Manage Listings</p>
                 </div>
                 <div class="carousel__slide">
-                  <div class="cs-img-placeholder" role="img" aria-label="Bulk Edit Page">Bulk Edit Page</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Bulk Edit Page" data-lightbox="lightbox-final-bulk">
+                    <img src="images/bulk_edit_3.png" alt="Final design — Bulk Edit Page" class="cs-carousel-img" />
+                  </button>
                   <p class="carousel__slide-label">Bulk Edit Page</p>
                 </div>
                 <div class="carousel__slide">
-                  <div class="cs-img-placeholder" role="img" aria-label="Create Listing">Create Listing</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Create Listing" data-lightbox="lightbox-final-create">
+                    <img src="images/final_create_listing.png" alt="Final design — Create Listing" class="cs-carousel-img" />
+                  </button>
                   <p class="carousel__slide-label">Create Listing</p>
                 </div>
                 <div class="carousel__slide">
-                  <div class="cs-img-placeholder" role="img" aria-label="Edit Listing">Edit Listing</div>
+                  <button class="lightbox-trigger" aria-label="View full size: Edit Listing" data-lightbox="lightbox-final-edit">
+                    <img src="images/final_edit_listing.png" alt="Final design — Edit Listing" class="cs-carousel-img" />
+                  </button>
                   <p class="carousel__slide-label">Edit Listing</p>
                 </div>
               </div>
@@ -512,6 +490,78 @@
       <a href="mailto:hello@leartmaloku.com" class="footer__contact">Contact me</a>
     </div>
   </footer>
+
+  <!-- ====== LIGHTBOXES ====== -->
+  <div class="lightbox" id="hero-lightbox" role="dialog" aria-modal="true" aria-label="Final design hero image" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/hero_image.png" alt="Inventory Management — Manage Listings and Edit Listing, final design" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-old-find" role="dialog" aria-modal="true" aria-label="Old — Find Listing Page" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/find_listings.png" alt="Old inventory management — Find Listing Page" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-old-manage" role="dialog" aria-modal="true" aria-label="Old — Manage Listings Page" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/results.png" alt="Old inventory management — Listing Results Page" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-old-create" role="dialog" aria-modal="true" aria-label="Old — Create Listing Page" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/add_listing.png" alt="Old inventory management — Add Listing Page" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-mockup-manage" role="dialog" aria-modal="true" aria-label="Mockup — Manage Listings" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/mockup_manage_listings.png" alt="Early mockup — Manage Listings" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-mockup-create" role="dialog" aria-modal="true" aria-label="Mockup — Create and Edit Listing" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/mockup_create_listing.png" alt="Early mockup — Create and Edit Listing" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-mockup-bulk" role="dialog" aria-modal="true" aria-label="Mockup — Bulk Edit" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/mockup_bulk_edit.png" alt="Early mockup — Bulk Edit" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-decision-1" role="dialog" aria-modal="true" aria-label="Decision 1 — Bulk Edit Page" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/bulk_edit_1.png" alt="Decision 1 — Dedicated Bulk Edit page" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-decision-2" role="dialog" aria-modal="true" aria-label="Decision 2 — Create and Edit Listing Form" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/listing_editor_1.png" alt="Decision 2 — Single-column Create and Edit Listing form" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-decision-3" role="dialog" aria-modal="true" aria-label="Decision 3 — First-Time User Tour" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/welcome_modal.png" alt="Decision 3 — First-time user welcome modal" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-final-manage" role="dialog" aria-modal="true" aria-label="Final — Manage Listings" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/final_manage_listings.png" alt="Final design — Manage Listings" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-final-bulk" role="dialog" aria-modal="true" aria-label="Final — Bulk Edit Page" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/bulk_edit_3.png" alt="Final design — Bulk Edit Page" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-final-create" role="dialog" aria-modal="true" aria-label="Final — Create Listing" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/final_create_listing.png" alt="Final design — Create Listing" class="lightbox__img" /></div>
+  </div>
+  <div class="lightbox" id="lightbox-final-edit" role="dialog" aria-modal="true" aria-label="Final — Edit Listing" hidden>
+    <button class="lightbox__close" aria-label="Close">&#x2715;</button>
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__content"><img src="images/final_edit_listing.png" alt="Final design — Edit Listing" class="lightbox__img" /></div>
+  </div>
 
   <script>
     /* ============================================================
@@ -622,6 +672,81 @@
     }
 
     document.querySelectorAll('.carousel').forEach(initCarousel);
+
+    /* ============================================================
+       Lightbox
+       ============================================================ */
+    (function () {
+      var activeLightbox = null;
+      var activeTriggers = [];
+      var activeIndex = 0;
+
+      document.querySelectorAll('.lightbox').forEach(function (lb) {
+        var nav = document.createElement('div');
+        nav.className = 'lightbox__nav';
+        nav.setAttribute('hidden', '');
+        nav.innerHTML =
+          '<button class="lightbox__nav-btn lightbox__nav-btn--prev" aria-label="Previous"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>' +
+          '<button class="lightbox__nav-btn lightbox__nav-btn--next" aria-label="Next"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>';
+        lb.appendChild(nav);
+      });
+
+      function navigateTo(index) {
+        if (!activeLightbox || activeTriggers.length <= 1) return;
+        activeIndex = ((index % activeTriggers.length) + activeTriggers.length) % activeTriggers.length;
+        var img = activeTriggers[activeIndex].querySelector('img');
+        var lbImg = activeLightbox.querySelector('.lightbox__img');
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+      }
+
+      function openLightbox(lightbox, triggers, index) {
+        activeLightbox = lightbox;
+        activeTriggers = triggers || [];
+        activeIndex = index || 0;
+        lightbox.removeAttribute('hidden');
+        var nav = lightbox.querySelector('.lightbox__nav');
+        if (activeTriggers.length > 1) nav.removeAttribute('hidden'); else nav.setAttribute('hidden', '');
+        lightbox.querySelector('.lightbox__close').focus();
+      }
+
+      function closeLightbox() {
+        if (activeLightbox) { activeLightbox.setAttribute('hidden', ''); activeLightbox = null; activeTriggers = []; activeIndex = 0; }
+      }
+
+      document.querySelectorAll('.lightbox-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var id = trigger.getAttribute('data-lightbox');
+          var lightbox = document.getElementById(id);
+          if (!lightbox) return;
+          var carousel = trigger.closest('.carousel');
+          var triggers, index;
+          if (carousel) {
+            triggers = Array.from(carousel.querySelectorAll('.lightbox-trigger'));
+            index = triggers.indexOf(trigger);
+            var img = trigger.querySelector('img');
+            lightbox.querySelector('.lightbox__img').src = img.src;
+            lightbox.querySelector('.lightbox__img').alt = img.alt;
+          } else {
+            triggers = [trigger]; index = 0;
+          }
+          openLightbox(lightbox, triggers, index);
+        });
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!activeLightbox) return;
+        if (e.target.closest('.lightbox__nav-btn--prev')) navigateTo(activeIndex - 1);
+        else if (e.target.closest('.lightbox__nav-btn--next')) navigateTo(activeIndex + 1);
+      });
+      document.querySelectorAll('.lightbox__close').forEach(function (b) { b.addEventListener('click', closeLightbox); });
+      document.querySelectorAll('.lightbox__backdrop').forEach(function (b) { b.addEventListener('click', closeLightbox); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') navigateTo(activeIndex - 1);
+        if (e.key === 'ArrowRight') navigateTo(activeIndex + 1);
+      });
+    })();
   </script>
 
 </body>
